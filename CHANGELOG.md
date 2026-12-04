@@ -2,6 +2,14 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.1.1 (4 de dezembro de 2026)
+
+Preparação para o lançamento da 1.0 do jogo.
+
+- **Atos 5 e 6:** o cronômetro continua contando e a janela da campanha avisa quando o guia do ato ainda não saiu. Antes, o programa achava que a campanha acabava no Ato 4.
+- **Novidades sem reinstalar:** guia da campanha, nomes, craft e buscas agora se atualizam sozinhos, com o programa aberto.
+- **Liga nova:** o preço escolhe a liga certa já nas primeiras horas, e a lista de ligas se atualiza sem reabrir o programa.
+
 ## 0.1.0 (4 de dezembro de 2026)
 
 Primeira versão pública.
