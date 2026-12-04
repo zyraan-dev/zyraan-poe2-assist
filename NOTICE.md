@@ -1,6 +1,5 @@
-# Créditos e licenças
+# Licenças de terceiros
 
-- [Guia do Exilado](https://github.com/zahduk/guia-do-exilado), de Zahduk: base deste aplicativo (MIT, texto completo em [LICENSE](LICENSE))
 - [Exile-UI](https://github.com/Lailloken/Exile-UI)
 - [Exiled Exchange 2](https://github.com/kvan7/Exiled-Exchange-2)
 - [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2): filtro de loot, baixado do repositório oficial (MIT)

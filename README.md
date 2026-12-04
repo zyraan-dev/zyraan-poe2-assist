@@ -108,8 +108,8 @@ Ele também não tem login, não mostra anúncios e não coleta os seus dados.
 - Achou um erro ou tem uma ideia? [Abra um aviso aqui](https://github.com/zyraan-dev/zyraan-poe2-assist/issues/new) ou fale no [Discord](https://discord.gg/mzrCrZazPb).
 - Vídeos e lives: [YouTube](https://www.youtube.com/@Zyraan) e [Twitch](https://www.twitch.tv/zyraan)
 
-## Créditos
+## Licença
 
-Baseado no [Guia do Exilado](https://github.com/zahduk/guia-do-exilado), de Zahduk (licença MIT). Os outros projetos e as licenças estão em [NOTICE.md](NOTICE.md) e [LICENSE](LICENSE).
+MIT. Veja [LICENSE](LICENSE) e [NOTICE.md](NOTICE.md).
 
 Path of Exile é marca registrada da Grinding Gear Games. Este projeto não é afiliado, endossado nem patrocinado pela Grinding Gear Games.
