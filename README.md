@@ -38,14 +38,16 @@ No programa, você vê o caminho completo e a lista de recompensas permanentes, 
 
 ### Preço dos itens
 
+Passe o mouse em um item no jogo e aperte <kbd>Ctrl</kbd> + <kbd>D</kbd>. O programa procura itens parecidos no site oficial de trocas e mostra quanto ele vale.
+
 <table>
   <tr>
-    <td width="36%"><img src="imagens/preco.webp" alt="Checagem de preço de um arco"></td>
-    <td valign="top">
-      <p>Passe o mouse em um item no jogo e aperte <kbd>Ctrl</kbd> + <kbd>D</kbd>.</p>
-      <p>O programa procura itens parecidos no site oficial de trocas e mostra um valor estimado, com os anúncios logo abaixo.</p>
-      <p>Você escolhe quais atributos importam e pesquisa de novo.</p>
-    </td>
+    <td width="50%" valign="top"><img src="imagens/preco-resumo.webp" alt="Preço de um arco no modo Resumo"></td>
+    <td width="50%" valign="top"><img src="imagens/preco.webp" alt="Preço do mesmo arco no modo Detalhes"></td>
+  </tr>
+  <tr>
+    <td><b>Resumo:</b> o valor e os mais baratos à venda.</td>
+    <td><b>Detalhes:</b> todos os filtros, para quem quer pesquisar a fundo.</td>
   </tr>
 </table>
 
