@@ -26,9 +26,13 @@ Quando sair uma versão nova, aparece um botão dourado no topo do programa. Voc
 
 ## O que ele faz
 
-### Campanha passo a passo
+### Campanha por cima do jogo
 
-O guia avança sozinho enquanto você joga e mostra o próximo destino. As recompensas permanentes ficam em uma lista, para você não deixar nenhuma para trás. Os nomes aparecem em português ou inglês, como no seu jogo.
+Uma janela pequena mostra o objetivo, as recompensas e o próximo destino. Ela avança sozinha enquanto você joga, e os nomes aparecem em português ou inglês, como no seu jogo.
+
+<img src="imagens/no-jogo.webp" alt="Janela da campanha aberta durante uma luta no Ato 1" width="100%">
+
+No programa, você vê o caminho completo e a lista de recompensas permanentes, para não deixar nenhuma para trás.
 
 <img src="imagens/campanha.webp" alt="Guia da campanha no Ato 1" width="100%">
 
