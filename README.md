@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/zyraan-dev/zyraan-poe2-assist/releases/latest"><img src="https://img.shields.io/github/v/release/zyraan-dev/zyraan-poe2-assist?label=vers%C3%A3o&color=c9a86a&labelColor=17130c&style=for-the-badge" alt="Versão mais nova"></a>
   <a href="https://github.com/zyraan-dev/zyraan-poe2-assist/releases"><img src="https://img.shields.io/github/downloads/zyraan-dev/zyraan-poe2-assist/total?label=downloads&color=c9a86a&labelColor=17130c&style=for-the-badge" alt="Total de downloads"></a>
-  <a href="https://discord.gg/mzrCrZazPb"><img src="https://img.shields.io/badge/Discord-entrar-5865f2?labelColor=17130c&style=for-the-badge" alt="Discord"></a>
+  <a href="https://discord.gg/mdw54cwRfk"><img src="https://img.shields.io/badge/Discord-entrar-5865f2?labelColor=17130c&style=for-the-badge" alt="Discord"></a>
 </p>
 
 O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com/@Zyraan) para quem joga Path of Exile 2 no Windows. Ele acompanha a sua campanha, instala o filtro de loot, mostra o preço dos itens e deixa você testar crafts sem gastar nada. É gratuito e está em português e inglês.
@@ -111,7 +111,7 @@ Ele também não tem login, não mostra anúncios e não coleta os seus dados.
 ## Novidades e ajuda
 
 - O que mudou em cada versão: [CHANGELOG.md](CHANGELOG.md)
-- Achou um erro ou tem uma ideia? [Abra um aviso aqui](https://github.com/zyraan-dev/zyraan-poe2-assist/issues/new) ou fale no [Discord](https://discord.gg/mzrCrZazPb).
+- Achou um erro ou tem uma ideia? [Abra um aviso aqui](https://github.com/zyraan-dev/zyraan-poe2-assist/issues/new) ou fale no [Discord](https://discord.gg/mdw54cwRfk).
 - Vídeos e lives: [YouTube](https://www.youtube.com/@Zyraan) e [Twitch](https://www.twitch.tv/zyraan)
 
 ## Licença
