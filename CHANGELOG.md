@@ -14,7 +14,6 @@ O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
   - **Contra:** contas com o inimigo da build, de um mapa ou de um chefe;
   - **Testar item:** cole qualquer item para ver o que ele muda.
 - **Janela do item:** tier de cada modificador, quão bom saiu o valor, o que ainda pode vir no item, o que o modificador profanado pode virar e o que cada essência coloca em cada tipo de item.
-- **Poço das Almas:** com as 3 opções na tela, aperte **Ctrl+Shift+R**: o programa mostra o tier de cada uma e o que ela faz na sua build.
 - **Unções (novo):** diga quais emoções você tem e veja o que dá para colocar no amuleto, com o preço.
 - **HUD da campanha:** três visuais para escolher (Completo, Compacto e Faixa).
 - **Termos do jogo explicados:** palavras como vida efetiva e escudo de energia ficam sublinhadas; passe o mouse para ver o que são.

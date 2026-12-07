@@ -59,7 +59,6 @@ O programa usa o **Path of Building 2** que você tem instalado. Escolha a sua b
 
 - no jogo, ao copiar um item, ele mostra se o item é **melhor, pior ou uma troca** para a sua build, com o dano e a vida efetiva;
 - em **Upgrades no trade**, ele procura itens à venda dentro do quanto você quer gastar e testa cada um na sua build, do melhor para o pior;
-- no **Poço das Almas**, um atalho lê as 3 opções do modificador profanado e mostra o tier e o efeito de cada uma.
 
 <img src="imagens/pob.webp" alt="Upgrades no trade testados na build" width="100%">
 
