@@ -20,6 +20,8 @@ O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com
 
 Se preferir não instalar, baixe o **`portatil.exe`**: é só abrir.
 
+> **Versão beta:** a 0.2.0 é uma versão de teste, com muita coisa nova. Ela pode ter bugs; se achar algum, use **Relatar problema**, no menu do programa.
+
 > **O Windows mostrou um aviso azul?** Ele aparece porque o programa ainda não tem assinatura digital, que é paga. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 Quando sair uma versão nova, aparece um botão dourado no topo do programa. Você clica e ele se atualiza.
@@ -51,11 +53,15 @@ Passe o mouse em um item no jogo e aperte <kbd>Ctrl</kbd> + <kbd>D</kbd>. O prog
   </tr>
 </table>
 
-### Comparador de itens
+### Path of Building (beta)
 
-Copie o item que você usa e depois o item novo com <kbd>Ctrl</kbd> + <kbd>C</kbd>. A tela mostra o que você ganha e o que perde com a troca.
+O programa usa o **Path of Building 2** que você tem instalado. Escolha a sua build e:
 
-<img src="imagens/comparar.webp" alt="Comparação entre duas luvas" width="100%">
+- no jogo, ao copiar um item, ele mostra se o item é **melhor, pior ou uma troca** para a sua build, com o dano e a vida efetiva;
+- em **Upgrades no trade**, ele procura itens à venda dentro do quanto você quer gastar e testa cada um na sua build, do melhor para o pior;
+- no **Poço das Almas**, um atalho lê as 3 opções do modificador profanado e mostra o tier e o efeito de cada uma.
+
+<img src="imagens/pob.webp" alt="Upgrades no trade testados na build" width="100%">
 
 ### Bancada de craft
 
@@ -85,7 +91,9 @@ Instala o filtro do [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter
 ### E também
 
 - **Regex:** buscas prontas para vendedor, mapas, tábuas e relíquias.
-- **Macros de chat:** comandos como ir para o esconderijo com uma tecla.
+- **Macros de chat:** comandos como ir para o esconderijo com uma tecla, e **@last** para responder a quem te sussurrou.
+- **Unções:** o que dá para colocar no amuleto com as emoções que você tem.
+- **Como usar:** passo a passo com imagens de cada tela, dentro do programa.
 - **Alarmes, notas e registro de trocas**, que podem ficar por cima do jogo.
 - **Cronômetro da campanha**, com o tempo de cada ato.
 - **Aviso de live** do canal, só dentro do programa.

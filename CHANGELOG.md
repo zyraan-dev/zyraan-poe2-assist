@@ -2,6 +2,28 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 1 (7 de dezembro de 2026)
+
+**Versão de teste (beta).** Esta versão traz muita coisa nova e ainda pode ter bugs. Se algo der errado, use **Relatar problema**, no menu.
+
+- **Path of Building (novo):** o programa usa o Path of Building 2 que você tem instalado. Escolha a sua build e:
+  - no jogo, ao copiar um item, a janela mostra se ele é **Melhor, Pior ou Troca** para a sua build, com o dano e a vida efetiva;
+  - **Upgrades no trade:** procura itens à venda dentro do quanto você quer gastar e testa cada um na sua build, do melhor para o pior. O item aparece como no jogo, com o botão **Comprar**;
+  - **Mais filtros:** o que conta como melhor, modificadores exigidos ou bloqueados, nível máximo;
+  - **Entrar no site de trade** pelo programa, para uma busca mais completa;
+  - **Contra:** contas com o inimigo da build, de um mapa ou de um chefe;
+  - **Testar item:** cole qualquer item para ver o que ele muda.
+- **Janela do item:** tier de cada modificador, quão bom saiu o valor, o que ainda pode vir no item, o que o modificador profanado pode virar e o que cada essência coloca em cada tipo de item.
+- **Poço das Almas:** com as 3 opções na tela, aperte **Ctrl+Shift+R**: o programa mostra o tier de cada uma e o que ela faz na sua build.
+- **Unções (novo):** diga quais emoções você tem e veja o que dá para colocar no amuleto, com o preço.
+- **HUD da campanha:** três visuais para escolher (Completo, Compacto e Faixa).
+- **Termos do jogo explicados:** palavras como vida efetiva e escudo de energia ficam sublinhadas; passe o mouse para ver o que são.
+- **Como usar:** botão novo na barra de cima, com o passo a passo e imagens de cada tela.
+- **Simples ou Detalhado:** em Configurações › Aparência, escolha quanta informação aparece.
+- **Macros de chat:** escreva **@last** para responder a quem te sussurrou por último.
+- **Comparar itens** saiu do menu: agora isso é feito na tela Path of Building.
+- **Visual:** efeitos de luz em painéis, botões e menu, e correção do quadro "Apoie o projeto".
+
 ## 0.1.3 (6 de dezembro de 2026)
 
 Agora dá para relatar problemas direto do programa.
