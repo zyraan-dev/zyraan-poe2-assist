@@ -8,7 +8,7 @@
   <a href="https://discord.gg/mdw54cwRfk"><img src="https://img.shields.io/badge/Discord-entrar-5865f2?labelColor=17130c&style=for-the-badge" alt="Discord"></a>
 </p>
 
-O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com/@Zyraan) para quem joga Path of Exile 2 no Windows. Ele acompanha a sua campanha, instala o filtro de loot, mostra o preço dos itens e deixa você testar crafts sem gastar nada. É gratuito e está em português e inglês.
+O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com/@Zyraan) para quem joga Path of Exile 2 no Windows. Ele acompanha a sua campanha, instala e personaliza o filtro de loot, mostra o preço dos itens, testa itens na sua build do Path of Building e deixa você testar crafts sem gastar nada. É gratuito e está em português e inglês.
 
 ## Baixar
 
@@ -16,7 +16,7 @@ O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com
 
 1. Na página que abrir, baixe o arquivo que termina em **`instalador.exe`**.
 2. Abra o arquivo e siga a instalação.
-3. Abra o programa e jogue. Ele encontra o Path of Exile 2 sozinho.
+3. Abra o programa, diga se você joga em português ou inglês e jogue. Ele encontra o Path of Exile 2 sozinho.
 
 Se preferir não instalar, baixe o **`portatil.exe`**: é só abrir.
 
@@ -53,12 +53,17 @@ Passe o mouse em um item no jogo e aperte <kbd>Ctrl</kbd> + <kbd>D</kbd>. O prog
   </tr>
 </table>
 
-### Path of Building (beta)
+Em itens de compra imediata, um botão leva você direto ao esconderijo do vendedor (é preciso entrar no site de trade pelo programa, na página oficial da GGG).
+
+### Minha build (Path of Building)
 
 O programa usa o **Path of Building 2** que você tem instalado. Escolha a sua build e:
 
 - no jogo, ao copiar um item, ele mostra se o item é **melhor, pior ou uma troca** para a sua build, com o dano e a vida efetiva;
-- em **Upgrades no trade**, ele procura itens à venda dentro do quanto você quer gastar e testa cada um na sua build, do melhor para o pior;
+- em **Upgrades no trade**, ele procura itens à venda dentro do quanto você quer gastar, só do nível que o seu personagem já usa, e testa cada um na sua build, do melhor para o pior;
+- trocou de item? Clique em **Equipei este item** e a build é atualizada numa cópia, sem mexer na original;
+- **Reimportar no PoB** abre o Path of Building; reimporte o personagem, salve e o programa se atualiza sozinho;
+- saiu versão nova do Path of Building? Clique em **Atualizar o PoB** e ele se atualiza sozinho, pelas betas se você quiser (elas trazem antes as classes e a árvore novas).
 
 <img src="imagens/pob.webp" alt="Upgrades no trade testados na build" width="100%">
 
@@ -70,11 +75,11 @@ Escolha a base, aplique orbes, essências e runas e veja a chance de cada modifi
 
 ### Filtro de loot
 
-Instala o filtro do [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) na pasta certa do jogo e mantém ele atualizado.
+Instala o filtro do [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) na pasta certa do jogo e mantém ele atualizado. Na aba **Aparência**, você muda a cor, o tamanho e o som de cada grupo de itens, ouve o som antes e pode usar um som seu.
 
 <img src="imagens/filtro.webp" alt="Tela do filtro de loot" width="100%">
 
-### Economia e guias
+### Preços e guias
 
 <table>
   <tr>
@@ -89,11 +94,11 @@ Instala o filtro do [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter
 
 ### E também
 
-- **Regex:** buscas prontas para vendedor, mapas, tábuas e relíquias.
+- **Buscas (regex):** buscas prontas para vendedor, mapas, tábuas e relíquias, no idioma do seu jogo.
 - **Macros de chat:** comandos como ir para o esconderijo com uma tecla, e **@last** para responder a quem te sussurrou.
 - **Unções:** o que dá para colocar no amuleto com as emoções que você tem.
-- **Como usar:** passo a passo com imagens de cada tela, dentro do programa.
-- **Alarmes, notas e registro de trocas**, que podem ficar por cima do jogo.
+- **Como usar:** passo a passo com imagens de cada tela, dentro do programa. Aperte <kbd>Ctrl</kbd> + <kbd>K</kbd> para achar qualquer tela ou função.
+- **Alarmes**, que podem ficar por cima do jogo.
 - **Cronômetro da campanha**, com o tempo de cada ato.
 - **Aviso de live** do canal, só dentro do programa.
 

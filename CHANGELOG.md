@@ -2,6 +2,29 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 2 (10 de dezembro de 2026)
+
+Visual novo, idioma do jogo em tudo e a sua build atualizada sem sair do programa.
+
+- **Visual novo:** o programa inteiro foi redesenhado e o menu agora segue o momento do jogo: **Jogar** (Campanha, Filtro de loot, Buscas), **Minha build** (Minha build, Unções), **Craft e mercado** (Bancada de craft, Preços), **Aprender** (Guias) e **Atalhos no jogo** (Macros e alarmes). Aperte **Ctrl+K** para achar qualquer tela ou função.
+- **Idioma do jogo:** na primeira vez, o programa pergunta se você joga em português ou inglês, e o botão **Jogo: PT/EN** no topo troca quando quiser. Vale para o item copiado, os nomes e as buscas (regex): as buscas prontas funcionam nos dois idiomas.
+- **Filtro de loot › Aparência (novo):** mude a cor, o tamanho e o som de cada grupo de itens do filtro. Dá para ouvir o som antes, usar um som seu e ver quais itens fazem parte de cada grupo, com o ícone.
+- **Ir até o hideout do vendedor:** nos preços e nos upgrades, itens de compra imediata têm um botão que leva você direto ao esconderijo de quem está vendendo. Para isso, entre no site de trade em Configurações › Preço (o login é na página oficial da GGG).
+- **Minha build** (antes "Path of Building"):
+  - **Equipei este item:** na janela do item no jogo e em Testar item, avise que trocou de item e a build é atualizada. As mudanças vão para uma cópia "(Assist)" da build; a sua build original não é alterada, e um botão leva as mudanças para o Path of Building quando você quiser;
+  - **Reimportar no PoB:** abre o Path of Building; reimporte o personagem lá, salve, e o programa se atualiza sozinho;
+  - **Upgrades no trade:** a opção **Só itens que meu personagem já usa** (ligada) busca só itens do nível da sua build ou menor;
+  - **Atualizar o PoB:** a tela mostra a versão do seu Path of Building e avisa quando sai uma nova. Um clique e o PoB se atualiza sozinho; o programa passa a usar o PoB novo na hora, sem reabrir. Com **Usar as betas do PoB** (ligado), você recebe antes as classes, a árvore e os itens novos da liga;
+  - **Testar item** aceita item copiado do jogo em português;
+  - a lista de builds mostra a ascendência e o nível de cada uma, e ao colar um código do PoB ou link do pobb.in você vê a classe, o nível e a habilidade principal antes de importar;
+  - os itens dos upgrades mostram o nível requerido;
+  - a tela cabe numa rolagem só.
+- **Janela do item (Ctrl+D):** mesmo visual da janela de preço e um canto para aumentar ou diminuir. Cada janela por cima do jogo guarda o próprio tamanho.
+- **HUD da campanha:** cresce para baixo sem sair da tela, o visual Faixa pode ser arrastado e some mais rápido ao trocar de janela. Em Configurações, cada visual tem uma prévia.
+- **Preços:** as categorias ficam num menu à esquerda. **Unções:** escolha a ordem da lista. **Guias:** as capas voltaram.
+- **Notas e Registro de trocas** saíram do menu.
+- **Correções:** funciona com o Path of Building 0.24 (comparar itens e Equipei davam erro depois de atualizar o PoB); item mágico em português com apóstrofo no nome (como "Traje do Macumbeiro") agora é reconhecido pelo Path of Building.
+
 ## 0.2.0 beta 1 (7 de dezembro de 2026)
 
 **Versão de teste (beta).** Esta versão traz muita coisa nova e ainda pode ter bugs. Se algo der errado, use **Relatar problema**, no menu.
