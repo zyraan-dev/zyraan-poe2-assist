@@ -230,6 +230,59 @@
     "Rakiata's Lesson: 15% of Armour also applies to Elemental Damage, Gain Deflection Rating equal to 12% of Evasion Rating e 12% faster start of Energy Shield Recharge"
    ],
    "warn": "A escolha da Lesson é definitiva."
+  },
+  {
+   "act": 5,
+   "cat": "vitals",
+   "title": "5% increased maximum Life",
+   "where": "The Cisterns",
+   "area": "g5_3_1",
+   "how": "Fale com a Elwynian no The Hideaway sobre o poço (Restoring the Supply), destrua os ninhos na Waterwheel das Cisterns, volte a ela e use o Mysterious Vial. Quem já ganhou o +5% de vida antigo (Interlúdio) não ganha de novo."
+  },
+  {
+   "act": 5,
+   "cat": "passive",
+   "title": "+2 pontos passivos",
+   "where": "The Grand Arena",
+   "area": "g5_6",
+   "how": "Chame o Cedrus na Plaza of Patrons (Dear Veronica), derrote Thrax, Cyclops of Trarthus na Grand Arena, entregue a Veronica ao Cedrus e use o Book of Specialisation.",
+   "value": 2
+  },
+  {
+   "act": 5,
+   "cat": "spirit",
+   "title": "+40 Spirit",
+   "where": "Blighted Crypt",
+   "area": "g5_8_2",
+   "how": "Entre na Blighted Crypt pelas Hallowed Tombs, chame a Elwynian na Source of the Blight, derrote a Blighted Revulsion e use o Gemcrust Skull.",
+   "value": 40
+  },
+  {
+   "act": 5,
+   "cat": "passive",
+   "title": "+2 pontos passivos",
+   "where": "Den of Pleasure",
+   "area": "g5_4",
+   "how": "Ache o Den of Pleasure pelas Fallen Estates ou pela Undercroft (Pleasure and Pain), derrote Armando, the Showman e use o Book of Specialisation.",
+   "value": 2
+  },
+  {
+   "act": 6,
+   "cat": "passive",
+   "title": "+2 pontos passivos",
+   "where": "Oriana's Dream",
+   "area": "g6_5",
+   "how": "Depois de salvar Asala, Doryani e Tavakai, entre no Oriana's Dream, derrote Oriana, the Fractured e use o Book of Specialisation.",
+   "value": 2
+  },
+  {
+   "act": 6,
+   "cat": "passive",
+   "title": "+2 pontos passivos",
+   "where": "Nexus of Nightmare",
+   "area": "g6_6_2",
+   "how": "Derrote The Beast, chefe final da campanha, e use o Book of Specialisation.",
+   "value": 2
   }
  ]
 }

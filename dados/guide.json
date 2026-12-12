@@ -962,24 +962,307 @@
           "kind": "boss",
           "title": "Conclua Heart of the Tribe",
           "notes": [
-            "Fim do Ato 4. Os Atos 5 e 6 entram no guia assim que os dados deles saírem."
+            "Fim do Ato 4. Volte a Kingsmarch e siga para Oriath Harbour: lá começa o Ato 5."
           ],
           "rewards": [
             {
               "quest": "Dark Mists",
               "items": "Mist-shrouded Tome, 7500 Gold, Uncut Skill Gem Level 13"
             }
-          ]
+          ],
+          "target": "g5_1"
         }
       ]
     },
     {
       "act": 5,
-      "steps": []
+      "steps": [
+        {
+          "id": "a5-01",
+          "area": "g5_1",
+          "kind": "boss",
+          "title": "Liberte o Cedrus e derrote Odyg, the Watch Sergeant",
+          "target": "g5_town",
+          "notes": [
+            "Fale com o Hooded One e siga até as muralhas da cidade.",
+            "O homem crucificado no porto é o Cedrus: solte ele."
+          ]
+        },
+        {
+          "id": "a5-02",
+          "area": "g5_town",
+          "kind": "quest",
+          "title": "Fale com o Cedrus e a Elwynian no The Hideaway",
+          "target": "g5_2",
+          "notes": [
+            "A Elwynian pede ajuda com o poço: é a missão do +5% de vida, nas Cisterns."
+          ]
+        },
+        {
+          "id": "a5-03",
+          "area": "g5_2",
+          "kind": "travel",
+          "title": "Atravesse Slums of Theopolis até The Cisterns",
+          "target": "g5_3_1",
+          "notes": [
+            "Chefe da área: Ursea, Matron of the Slumborn."
+          ]
+        },
+        {
+          "id": "a5-04",
+          "area": "g5_3_1",
+          "kind": "boss",
+          "title": "Destrua os ninhos na Waterwheel e derrote The Vermin Lord",
+          "target": "g5_5",
+          "notes": [
+            "Depois dos ninhos, volte à Elwynian no The Hideaway e use o Mysterious Vial."
+          ],
+          "rewards": [
+            {
+              "quest": "Restoring the Supply",
+              "items": "Mysterious Vial (5% increased maximum Life)",
+              "from": "Elwynian"
+            }
+          ]
+        },
+        {
+          "id": "a5-05",
+          "area": "g5_5",
+          "kind": "quest",
+          "title": "Chame o Cedrus na Plaza of Patrons e entre na The Grand Arena",
+          "target": "g5_6",
+          "notes": [
+            "Chefe da Plaza: The Profane Colossus."
+          ]
+        },
+        {
+          "id": "a5-06",
+          "area": "g5_6",
+          "kind": "boss",
+          "title": "Derrote Thrax, Cyclops of Trarthus e pegue a Veronica",
+          "target": "g5_7",
+          "notes": [
+            "Entregue a Veronica ao Cedrus para ganhar o livro."
+          ],
+          "rewards": [
+            {
+              "quest": "Dear Veronica",
+              "items": "Book of Specialisation (2 Weapon Set Passive Skill Points)",
+              "from": "Cedrus"
+            }
+          ]
+        },
+        {
+          "id": "a5-07",
+          "area": "g5_7",
+          "kind": "boss",
+          "title": "Fale com Innocence e derrote Phanos, Last Disciple of Auria",
+          "target": "g5_8_1",
+          "notes": [
+            "No Temple of Innocence, chame o Cedrus e o Hooded One."
+          ]
+        },
+        {
+          "id": "a5-08",
+          "area": "g5_8_1",
+          "kind": "travel",
+          "title": "Atravesse The Hallowed Tombs e entre na Blighted Crypt",
+          "target": "g5_8_2",
+          "notes": [
+            "Chefe da área: Caelus, Blighted Knight."
+          ]
+        },
+        {
+          "id": "a5-09",
+          "area": "g5_8_2",
+          "kind": "boss",
+          "title": "Derrote a Blighted Revulsion e use o Gemcrust Skull",
+          "target": "g5_9",
+          "notes": [
+            "Chame a Elwynian na Source of the Blight.",
+            "Volte às Hallowed Tombs para seguir até Gardens of Cecilia."
+          ],
+          "rewards": [
+            {
+              "quest": "The Blighted",
+              "items": "Gemcrust Skull (+40 Spirit), Uncut Skill Gem Level 14",
+              "from": "Elwynian"
+            }
+          ]
+        },
+        {
+          "id": "a5-10",
+          "area": "g5_9",
+          "kind": "travel",
+          "title": "Atravesse Gardens of Cecilia até Fallen Estates",
+          "target": "g5_10"
+        },
+        {
+          "id": "a5-11",
+          "area": "g5_10",
+          "kind": "quest",
+          "title": "Abra o portão das Fallen Estates",
+          "target": "g5_11",
+          "notes": [
+            "Chame o Cedrus e a Elwynian no portão."
+          ]
+        },
+        {
+          "id": "a5-12",
+          "area": "g5_11",
+          "kind": "boss",
+          "title": "Ponha os 4 bustos nos pedestais e derrote Siro, the Tortured Beast",
+          "target": "g5_12",
+          "notes": [
+            "Os bustos ficam espalhados pela Estate of the High Templar."
+          ]
+        },
+        {
+          "id": "a5-13",
+          "area": "g5_12",
+          "kind": "travel",
+          "title": "Atravesse The Undercroft e entre no Den of Pleasure",
+          "target": "g5_4",
+          "notes": [
+            "O Rafe, preso na Makeshift Prison, dá pistas da Blighted Crypt e do Den of Pleasure."
+          ]
+        },
+        {
+          "id": "a5-14",
+          "area": "g5_4",
+          "kind": "boss",
+          "title": "Derrote Armando, the Showman e use o livro",
+          "target": "g5_13",
+          "notes": [
+            "Volte à Undercroft para seguir até Cradle of the Nine."
+          ],
+          "rewards": [
+            {
+              "quest": "Pleasure and Pain",
+              "items": "Book of Specialisation (2 Weapon Set Passive Skill Points), 5 Rogue's Marker",
+              "from": "Armando"
+            }
+          ]
+        },
+        {
+          "id": "a5-15",
+          "area": "g5_13",
+          "kind": "boss",
+          "title": "Fale com a Essie e derrote Paulius, Protector of the Nine",
+          "target": "g5_14",
+          "notes": [
+            "O Rector Austerus dá a Twilight Doctrine (experiência)."
+          ]
+        },
+        {
+          "id": "a5-16",
+          "area": "g5_14",
+          "kind": "boss",
+          "title": "Derrote Nero, Pontifex of Utopia",
+          "target": "g5_15"
+        },
+        {
+          "id": "a5-17",
+          "area": "g5_15",
+          "kind": "boss",
+          "title": "Derrote Magnus, Gavel of the Saviour e abra a Sea Gate",
+          "target": "g5_16"
+        },
+        {
+          "id": "a5-18",
+          "area": "g5_16",
+          "kind": "boss",
+          "title": "Derrote Lumerius, the Saviour",
+          "target": "g6_town",
+          "notes": [
+            "Fim do Ato 5. Siga para All That Remains."
+          ]
+        }
+      ]
     },
     {
       "act": 6,
-      "steps": []
+      "steps": [
+        {
+          "id": "a6-01",
+          "area": "g6_town",
+          "kind": "quest",
+          "title": "Fale com o Hooded One em All That Remains",
+          "target": "g6_1"
+        },
+        {
+          "id": "a6-02",
+          "area": "g6_1",
+          "kind": "travel",
+          "title": "Explore a Corrupted Expanse e entre no Asala's Dream",
+          "target": "g6_2",
+          "notes": [
+            "Os sonhos de Asala, Doryani e Tavakai saem todos da Corrupted Expanse."
+          ]
+        },
+        {
+          "id": "a6-03",
+          "area": "g6_2",
+          "kind": "boss",
+          "title": "Derrote Asala, the Divine Sekhema e abra o casulo",
+          "target": "g6_3"
+        },
+        {
+          "id": "a6-04",
+          "area": "g6_3",
+          "kind": "boss",
+          "title": "Derrote Doryani, the Prodigium e abra o casulo",
+          "target": "g6_4"
+        },
+        {
+          "id": "a6-05",
+          "area": "g6_4",
+          "kind": "boss",
+          "title": "Derrote Tavakai, the Ngakuramakoi e abra o casulo",
+          "target": "g6_5",
+          "notes": [
+            "Com os três salvos, ache o caminho para o Oriana's Dream."
+          ]
+        },
+        {
+          "id": "a6-06",
+          "area": "g6_5",
+          "kind": "boss",
+          "title": "Derrote Oriana, the Fractured e use o livro",
+          "target": "g6_6_1",
+          "rewards": [
+            {
+              "quest": "The Edge of Oblivion",
+              "items": "Book of Specialisation (2 Weapon Set Passive Skill Points)",
+              "from": "Oriana"
+            }
+          ]
+        },
+        {
+          "id": "a6-07",
+          "area": "g6_6_1",
+          "kind": "travel",
+          "title": "Atravesse Domain of the Beast até Nexus of Nightmare",
+          "target": "g6_6_2"
+        },
+        {
+          "id": "a6-08",
+          "area": "g6_6_2",
+          "kind": "boss",
+          "title": "Derrote The Beast e use o livro",
+          "target": "g_endgame_town",
+          "notes": [
+            "Fim da campanha. Fale com o Hooded One e o Doryani e viaje pelo mapa do mundo até The Ziggurat Refuge: lá começa o endgame."
+          ],
+          "rewards": [
+            {
+              "quest": "The Edge of Oblivion",
+              "items": "Book of Specialisation (2 Weapon Set Passive Skill Points)",
+              "from": "The Beast"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
