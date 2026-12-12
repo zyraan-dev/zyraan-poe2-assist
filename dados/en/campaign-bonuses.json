@@ -106,5 +106,29 @@
    "Kaom's Lesson: 30% increased Global Armour, Evasion and Energy Shield",
    "Rakiata's Lesson: 15% of Armour also applies to Elemental Damage, Gain Deflection Rating equal to 12% of Evasion Rating and 12% faster start of Energy Shield Recharge"
   ]
+ },
+ {
+  "title": "5% increased maximum Life",
+  "how": "Talk to Elwynian in The Hideaway about the well (Restoring the Supply), destroy the nests at the Waterwheel in The Cisterns, go back to her and use the Mysterious Vial. Characters that already got the old +5% life (Interlude) do not get it again."
+ },
+ {
+  "title": "+2 passive points",
+  "how": "Summon Cedrus in the Plaza of Patrons (Dear Veronica), defeat Thrax, Cyclops of Trarthus in The Grand Arena, hand Veronica to Cedrus and use the Book of Specialisation."
+ },
+ {
+  "title": "+40 Spirit",
+  "how": "Enter the Blighted Crypt from The Hallowed Tombs, summon Elwynian at the Source of the Blight, defeat the Blighted Revulsion and use the Gemcrust Skull."
+ },
+ {
+  "title": "+2 passive points",
+  "how": "Find the Den of Pleasure from the Fallen Estates or The Undercroft (Pleasure and Pain), defeat Armando, the Showman and use the Book of Specialisation."
+ },
+ {
+  "title": "+2 passive points",
+  "how": "After saving Asala, Doryani and Tavakai, enter Oriana's Dream, defeat Oriana, the Fractured and use the Book of Specialisation."
+ },
+ {
+  "title": "+2 passive points",
+  "how": "Defeat The Beast, the final boss of the campaign, and use the Book of Specialisation."
  }
 ]

@@ -302,7 +302,141 @@
  "a4-22": {
   "title": "Complete Heart of the Tribe",
   "notes": [
-   "End of Act 4. Acts 5 and 6 join the guide as soon as their data is out."
+   "End of Act 4. Go back to Kingsmarch and head to Oriath Harbour: Act 5 starts there."
+  ]
+ },
+ "a5-01": {
+  "title": "Free Cedrus and defeat Odyg, the Watch Sergeant",
+  "notes": [
+   "Talk to the Hooded One and head to the city walls.",
+   "The crucified man at the harbour is Cedrus: free him."
+  ]
+ },
+ "a5-02": {
+  "title": "Talk to Cedrus and Elwynian in The Hideaway",
+  "notes": [
+   "Elwynian asks for help with the well: that is the +5% life quest, in The Cisterns."
+  ]
+ },
+ "a5-03": {
+  "title": "Cross the Slums of Theopolis to The Cisterns",
+  "notes": [
+   "Area boss: Ursea, Matron of the Slumborn."
+  ]
+ },
+ "a5-04": {
+  "title": "Destroy the nests at the Waterwheel and defeat The Vermin Lord",
+  "notes": [
+   "After the nests, go back to Elwynian in The Hideaway and use the Mysterious Vial."
+  ]
+ },
+ "a5-05": {
+  "title": "Summon Cedrus in the Plaza of Patrons and enter The Grand Arena",
+  "notes": [
+   "Plaza boss: The Profane Colossus."
+  ]
+ },
+ "a5-06": {
+  "title": "Defeat Thrax, Cyclops of Trarthus and take Veronica",
+  "notes": [
+   "Hand Veronica to Cedrus to get the book."
+  ]
+ },
+ "a5-07": {
+  "title": "Talk to Innocence and defeat Phanos, Last Disciple of Auria",
+  "notes": [
+   "In the Temple of Innocence, summon Cedrus and the Hooded One."
+  ]
+ },
+ "a5-08": {
+  "title": "Cross The Hallowed Tombs and enter the Blighted Crypt",
+  "notes": [
+   "Area boss: Caelus, Blighted Knight."
+  ]
+ },
+ "a5-09": {
+  "title": "Defeat the Blighted Revulsion and use the Gemcrust Skull",
+  "notes": [
+   "Summon Elwynian at the Source of the Blight.",
+   "Go back to The Hallowed Tombs to reach the Gardens of Cecilia."
+  ]
+ },
+ "a5-10": {
+  "title": "Cross the Gardens of Cecilia to the Fallen Estates"
+ },
+ "a5-11": {
+  "title": "Open the gate of the Fallen Estates",
+  "notes": [
+   "Summon Cedrus and Elwynian at the gate."
+  ]
+ },
+ "a5-12": {
+  "title": "Put the 4 busts on the pedestals and defeat Siro, the Tortured Beast",
+  "notes": [
+   "The busts are spread around the Estate of the High Templar."
+  ]
+ },
+ "a5-13": {
+  "title": "Cross The Undercroft and enter the Den of Pleasure",
+  "notes": [
+   "Rafe, in the Makeshift Prison, gives hints about the Blighted Crypt and the Den of Pleasure."
+  ]
+ },
+ "a5-14": {
+  "title": "Defeat Armando, the Showman and use the book",
+  "notes": [
+   "Go back to The Undercroft to reach the Cradle of the Nine."
+  ]
+ },
+ "a5-15": {
+  "title": "Talk to Essie and defeat Paulius, Protector of the Nine",
+  "notes": [
+   "Rector Austerus gives the Twilight Doctrine (experience)."
+  ]
+ },
+ "a5-16": {
+  "title": "Defeat Nero, Pontifex of Utopia"
+ },
+ "a5-17": {
+  "title": "Defeat Magnus, Gavel of the Saviour and open the Sea Gate"
+ },
+ "a5-18": {
+  "title": "Defeat Lumerius, the Saviour",
+  "notes": [
+   "End of Act 5. Head to All That Remains."
+  ]
+ },
+ "a6-01": {
+  "title": "Talk to the Hooded One in All That Remains"
+ },
+ "a6-02": {
+  "title": "Explore the Corrupted Expanse and enter Asala's Dream",
+  "notes": [
+   "The dreams of Asala, Doryani and Tavakai all start from the Corrupted Expanse."
+  ]
+ },
+ "a6-03": {
+  "title": "Defeat Asala, the Divine Sekhema and open the cocoon"
+ },
+ "a6-04": {
+  "title": "Defeat Doryani, the Prodigium and open the cocoon"
+ },
+ "a6-05": {
+  "title": "Defeat Tavakai, the Ngakuramakoi and open the cocoon",
+  "notes": [
+   "With all three saved, find the way into Oriana's Dream."
+  ]
+ },
+ "a6-06": {
+  "title": "Defeat Oriana, the Fractured and use the book"
+ },
+ "a6-07": {
+  "title": "Cross the Domain of the Beast to the Nexus of Nightmare"
+ },
+ "a6-08": {
+  "title": "Defeat The Beast and use the book",
+  "notes": [
+   "End of the campaign. Talk to the Hooded One and Doryani and travel on the world map to The Ziggurat Refuge: the endgame starts there."
   ]
  }
 }
