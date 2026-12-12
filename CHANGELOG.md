@@ -2,6 +2,15 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 6 (12 de dezembro de 2026)
+
+- **Minha build › Upgrades no trade › Defesa da base:** no elmo, no peitoral, nas luvas e nas botas, marque as defesas que a sua build usa (**Armadura**, **Evasão**, **Escudo de Energia**). A busca traz só bases com essas defesas e nenhuma outra: com Evasão + Escudo de Energia, por exemplo, vêm só peças Evasão/Escudo de Energia, sem armaduras e sem robes só de Escudo de Energia. Nada marcado = qualquer base, como antes. O programa mostra a defesa do item que você usa e guarda a escolha de cada build. As contas do Path of Building passam a usar uma base com as defesas marcadas, então os modificadores dessas defesas valem o certo na busca.
+- **Minha build › Upgrades no trade, nova organização:** os espaços da build ficam numa lista à esquerda (com o item que você usa) e a busca tem duas abas: **Busca** (quanto gastar, anúncios, quantidade, defesa e nível) e **Prioridades**.
+- **Prioridade dos modificadores:** na aba Prioridades, escolha os modificadores que você quer naquele espaço e deslize de **Evitar** até **Obrigatório**. Baixa, Média e Alta pesam na busca e dão pontos (★) na lista, mesmo para o que não muda o dano nem a vida no Path of Building (como velocidade de movimento nas botas); Obrigatório só traz itens com ele e Evitar tira os que têm. Cada espaço guarda as suas prioridades. Os pesos de dano, vida efetiva e outros números viraram controles deslizantes.
+- **Correções:**
+  - os botões **Comprar** e **Abrir a busca completa no navegador** davam "Failed to load search state" no site de trade, que mudou o formato dos links na 1.0. A busca completa também abria na liga Standard;
+  - amuletos com **+ nível de todas as habilidades de armadilha** (e armas de armadilha com esse modificador) agora entram na busca de upgrades: o Path of Building ainda não lista esse modificador para eles.
+
 ## 0.2.0 beta 5 (12 de dezembro de 2026)
 
 Correções da 1.0.

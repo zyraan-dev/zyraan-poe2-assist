@@ -181,10 +181,11 @@ O programa usa o **Path of Building 2** que você tem instalado, sem abrir a jan
 3. Escolha a build na barra de cima da tela. A lista mostra a ascendência e o nível de cada build, para você escolher a certa.
 4. Em **Contra**, escolha se as contas usam o inimigo da build, de mapa ou um chefe.
 
-**Upgrades no trade:** escolha o espaço (anel, botas…), quanto quer gastar e clique em **Procurar**. O programa testa cada item à venda na sua build e mostra os melhores primeiro, com o nível requerido de cada um.
+**Upgrades no trade:** escolha o espaço (anel, botas…) na lista da esquerda e, na aba **Busca**, quanto quer gastar. Clique em **Procurar upgrades**: o programa testa cada item à venda na sua build e mostra os melhores primeiro, com o nível requerido de cada um.
 
 - Clique num item para ver a carta dele como no jogo e o que muda na sua build. **Comprar** abre o anúncio no site oficial.
-- **Mais filtros** muda os pesos, exige ou bloqueia modificadores e limita o nível.
+- Na aba **Prioridades**, escolha os modificadores que você quer naquele espaço (ex.: velocidade de movimento nas botas) e deslize de **Evitar** até **Obrigatório**. Baixa, Média e Alta pesam na busca e dão pontos (★) na lista; Obrigatório só traz itens com ele. Os pesos de dano, vida efetiva e outros números também ficam ali.
+- Em elmo, peitoral, luvas e botas, **Defesa da base** traz só bases com as defesas que a sua build usa.
 - **Só itens que meu personagem já usa** (ligado) busca só itens do nível da sua build.
 - Entre no site de trade (botão **Entrar**) para a busca completa e para ir direto ao esconderijo do vendedor.
 
