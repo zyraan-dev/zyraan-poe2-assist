@@ -2,6 +2,38 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 5 (12 de dezembro de 2026)
+
+Correções da 1.0.
+
+- **Itens com nome novo da 1.0:** a GGG renomeou e criou bases de itens na 1.0 (por exemplo, Plated Raiment virou **Scholar's Raiment**). O Path of Building 0.25 ainda tem os nomes antigos, e a janela do item mostrava "O PoB não reconheceu esse item". Agora o programa conhece as bases da 1.0 e compara esses itens com a sua build. O seu Path of Building não é alterado.
+- **Minha build › Upgrades no trade:**
+  - o botão de comprar abria só a página da liga no site de trade, sem a busca. Agora abre a busca com o item certo, e o link da busca completa também voltou a funcionar;
+  - **ir ao hideout de novo:** depois de ir ao hideout de um vendedor, o botão ficava apagado. Agora dá para ir de novo quantas vezes precisar (o programa pede um código novo ao site, como o próprio site faz). Se o item já foi vendido, aparece o aviso.
+- **Preços:** o mesmo vale para o botão de ir ao hideout na checagem de preço.
+
+## 0.2.0 beta 4 (11 de dezembro de 2026)
+
+Atualização para a versão 1.0 do Path of Exile 2.
+
+- **Campanha:** os **Atos 5 e 6** entram no guia, no HUD e no cronômetro. São 18 etapas no Ato 5 (Oriath, do Oriath Harbour ao Lumerius) e 8 no Ato 6 (os sonhos e The Beast), até The Ziggurat Refuge, onde começa o endgame.
+- **Campanha › Bônus permanentes:** os novos dos Atos 5 e 6 entram na lista:
+  - +5% de vida (Mysterious Vial, nas Cisterns);
+  - +40 de Spirit (Gemcrust Skull, na Blighted Crypt);
+  - 2 livros de +2 pontos no Ato 5 (Thrax e Armando);
+  - 2 livros de +2 pontos no Ato 6 (Oriana e The Beast).
+- **Escudos da 1.0:** Tower Shields, Crest Shields e Targes aparecem na comparação com a sua build e têm os nomes em português (Escudos Torreões, Escudos-brasão, Tarjas), também nas buscas do vendedor. No preço, Crest Shields e Targes são buscados pelo nome da base, porque o site de trade ainda não tem categoria para eles.
+- **Preços:** armas de armadilha (Traps) passam a ter checagem de preço.
+
+## 0.2.0 beta 3 (11 de dezembro de 2026)
+
+Armas de armadilha na sua build: comparar e buscar upgrades.
+
+- **Minha build › comparar itens:** a janela do item no jogo agora compara **armas de armadilha (Traps)** com a sua build, como já fazia com adagas, arcos e as outras armas. Para isso o seu Path of Building precisa reconhecer armas de armadilha: o PoB 0.25 ainda não reconhece, e nesse caso a comparação não aparece. Quando o PoB passar a reconhecer, ela aparece sozinha, sem precisar atualizar o programa de novo.
+- **Minha build › Upgrades no trade:** dá para buscar upgrade da **arma de armadilha (Trap)**. A busca procura só armadilhas no site de trade e usa os modificadores de arma de duas mãos à distância, porque o Path of Building ainda não tem a lista completa dos modificadores de armadilha.
+- **Minha build:** as armas do **outro jogo de armas** (o da troca, tecla X no jogo) também aparecem na lista, como **Arma 1 (troca)** e **Arma 2 (troca)**. Os números delas são calculados com esse jogo de armas em uso. Se nada no seu PoB usa aquelas armas, a busca avisa que não há o que procurar.
+- **Preços:** o aviso para ir até o hideout do vendedor agora indica o lugar certo para entrar no site de trade (botão **Entrar** em Minha build › Upgrades no trade).
+
 ## 0.2.0 beta 2 (10 de dezembro de 2026)
 
 Visual novo, idioma do jogo em tudo e a sua build atualizada sem sair do programa.
