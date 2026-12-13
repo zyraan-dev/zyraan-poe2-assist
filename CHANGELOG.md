@@ -2,6 +2,37 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 7 (13 de dezembro de 2026)
+
+A tela **Minha build** foi refeita: uma aba para a sua build e outra só para upgrades.
+
+- **Aba Build (nova):**
+  - **o personagem:** retrato da ascendência (ou da classe), nome da build, classe, nível e habilidade principal;
+  - **os números:** DPS, vida efetiva, vida e escudo de energia, com o **Contra** (inimigo da build, de mapa ou chefe) ao lado. **Resistências** (fogo, frio, raio e caos) são novidade;
+  - **itens equipados no formato do inventário do jogo:** cada item no tamanho que ocupa no jogo, com a imagem e a cor da raridade, mais frascos e patuás embaixo. Os nomes ficam numa lista ao lado. Passe o mouse num item para ver o **cartão dele, como no jogo**, com os modificadores em português; clique para procurar um upgrade para aquele espaço;
+  - **habilidades da build:** escolha a **habilidade principal** e marque quais contam no **DPS total** (o "Include in Full DPS" do Path of Building). Cada habilidade mostra o nível e a qualidade da gema e as **gemas de suporte** ligadas nela. O programa recalcula na hora, e a busca de upgrades passa a valer para essas habilidades. A mudança vai para a cópia "(Assist)" da build; **Levar para o PoB** grava no Path of Building;
+  - **Minhas builds:** todas as builds numa lista, com classe, nível, habilidade e origem (PoB, importada ou cópia do Assist). **Usar**, **Esconder** (some da lista sem apagar nada do PoB) e **Apagar** (só as importadas e as cópias do Assist; vão para a lixeira do Windows). **Importar build** fica aqui;
+  - **Evolução da build (novo):** o programa guarda o DPS, a vida efetiva, a vida e o nível sempre que a build muda (reimportar no PoB, equipar um item, trocar a habilidade) e mostra um gráfico ao longo da liga, com quanto subiu desde o começo. Passe o mouse para ver cada registro; dá para ver tudo em tabela;
+  - **Path of Building:** pasta, versão, betas, comparar no jogo, reimportar e atualizar num quadro só.
+- **Aba Upgrades:** tudo de upgrade num lugar só, com uma faixa da build no topo e três partes:
+  - **Procurar no trade:** os espaços da build numa faixa em cima, a busca com **Busca** e **Prioridades**, e o quadro **Equipado agora**, com o item que você usa naquele espaço e os modificadores dele;
+  - **Onde gastar (novo):** o programa procura o melhor upgrade de **todos os espaços de uma vez** (armas, armaduras e joias; frascos e patuás se você marcar) dentro do orçamento, testa cada um na sua build e monta um ranking de **qual peça trocar primeiro**, por ganho por divine ou por maior ganho. Usa as prioridades e a defesa da base de cada espaço. Em **Detalhes** cada espaço mostra até 3 opções com o cartão do item, o ganho de DPS e vida efetiva, e os botões **Comprar**, **Ir até o hideout** e **Equipei este item**; passar o mouse no nome mostra o item. A pesquisa fica guardada ao trocar de aba ou de tela, até você fazer outra ou clicar em **Limpar pesquisa**. Leva cerca de meio minuto, porque o site de trade aceita poucas buscas por minuto;
+  - **Testar um item:** cole um item e veja o que ele muda.
+- **Modificadores da 1.0 na busca de upgrades:** 27 modificadores que existem na 1.0, mas o Path of Building ainda não procurava, entram na busca. Por exemplo:
+  - nas armas de armadilha: **limite de armadilhas**, **recarga ao arremessar armadilhas**, nível de habilidades de armadilha, Destreza e Inteligência;
+  - nos cintos: **frascos ganham cargas por segundo**;
+  - em varinhas e cajados: magnitude de maldições, efeito de exposição, definhamento e decomposição;
+  - em maças, espadas e talismãs: **fúria máxima** e Glória.
+
+  O que o Path of Building não sabe calcular não pesa na busca.
+- **Janela do item › Reforja: Forgemark e Bloodvial (novo):** num item raro, mostra os materiais da bancada de reforja que servem nele (Forgemark comum, maior e perfeito; melhoria de tier; Bloodvial) e, com a sua build escolhida, **quanto cada modificador vale** — o que a build perde se ele sair. Os que não fazem diferença aparecem como **trocar** (e "ou Bloodvial" quando são sufixo); os que carregam a build e ainda podem melhorar, como **subir tier**. Avisa que tudo precisa ser marcado de uma vez, porque o item reforjado não volta à bancada.
+- **Janela do item: arrastar e fixar:** arraste a janela pela barra de cima para pôr onde quiser. O **alfinete** fixa a janela: ela não fecha ao tirar o mouse, só pelo × ou Esc, e o próximo item copiado aparece no mesmo lugar, bom para comparar com calma. Se você sair do jogo, ela some e volta junto com ele.
+- **Janela do item com os dados da 1.0:** os tiers de cada modificador e o que ainda pode vir no item foram atualizados para a 1.0, e as **armas de armadilha** ganharam essa lista.
+- **Correções:**
+  - a lista de espaços da busca segue a ordem do jogo (armas, armaduras, joias, frascos e patuás);
+  - **modificadores em português:** os que faltavam na tradução (como **+ nível de todas as habilidades de armadilha**, **limite de armadilhas** e **Concede Habilidade**) agora aparecem em português nos itens da busca de upgrades e no quadro Equipado agora;
+  - alguns modificadores de dano adicionado apareciam com o número errado em português ("Adiciona de 1 a 2" num item com 2 a 20).
+
 ## 0.2.0 beta 6 (12 de dezembro de 2026)
 
 - **Minha build › Upgrades no trade › Defesa da base:** no elmo, no peitoral, nas luvas e nas botas, marque as defesas que a sua build usa (**Armadura**, **Evasão**, **Escudo de Energia**). A busca traz só bases com essas defesas e nenhuma outra: com Evasão + Escudo de Energia, por exemplo, vêm só peças Evasão/Escudo de Energia, sem armaduras e sem robes só de Escudo de Energia. Nada marcado = qualquer base, como antes. O programa mostra a defesa do item que você usa e guarda a escolha de cada build. As contas do Path of Building passam a usar uma base com as defesas marcadas, então os modificadores dessas defesas valem o certo na busca.

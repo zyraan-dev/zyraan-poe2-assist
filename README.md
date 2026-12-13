@@ -20,7 +20,7 @@ O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com
 - [Por cima do jogo](#por-cima-do-jogo): preço do item, janela do item, campanha
 - [As telas do programa](#as-telas-do-programa)
   - [Jogar](#jogar): início, campanha, filtro de loot, buscas (regex)
-  - [Minha build](#minha-build): Path of Building, upgrades no trade, unções
+  - [Minha build](#minha-build): o seu personagem, upgrades no trade, unções
   - [Craft e mercado](#craft-e-mercado): bancada de craft, preços
   - [Aprender](#aprender): guias e builds
   - [Atalhos no jogo (macros e alarmes)](#macros-e-alarmes)
@@ -97,7 +97,7 @@ Passe o mouse em um item no jogo e aperte <kbd>Ctrl</kbd> + <kbd>D</kbd>. O prog
 </table>
 
 - Marque ou desmarque os modificadores para deixar a busca mais ou menos parecida com o seu item.
-- Em itens de compra imediata, um botão leva você direto ao esconderijo do vendedor. Para isso, entre no site de trade pelo programa, no botão **Entrar** de **Minha build › Upgrades no trade**. O login é feito na página oficial da GGG, e o programa nunca vê a sua senha.
+- Em itens de compra imediata, um botão leva você direto ao esconderijo do vendedor. Para isso, entre no site de trade pelo programa, no botão **Entrar** de **Minha build › Upgrades**. O login é feito na página oficial da GGG, e o programa nunca vê a sua senha.
 
 ### Janela do item
 
@@ -109,7 +109,10 @@ Passe o mouse em um item e aperte <kbd>Caps Lock</kbd> (ou <kbd>Ctrl</kbd> + <kb
 - os prefixos e sufixos que ainda cabem e **o que ainda pode vir** no item;
 - com uma build escolhida em **Minha build**: se o item é **melhor, pior ou uma troca** para você, com o dano e a vida efetiva. Trocou de item? Clique em **Equipei este item** ali mesmo;
 - num item com modificador profanado escondido, o que ele pode virar; numa essência, o que ela coloca em cada tipo de item;
+- num item raro, **Reforja: Forgemark e Bloodvial**: os materiais da bancada de reforja da 1.0 que servem nele (Forgemark, melhoria de tier e Bloodvial) e, com a sua build, **quanto cada modificador vale** (o que a build perde sem ele) e quais vale **trocar** ou **subir de tier**;
 - botões para a Wiki, o PoE2DB e o Craft of Exile.
+
+Arraste a janela pela barra de cima para mudar de lugar. O **alfinete** fixa a janela: ela não fecha ao tirar o mouse (só pelo × ou Esc) e o próximo item copiado aparece no mesmo lugar.
 
 > Use <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> (cópia avançada) se for copiar na mão: com <kbd>Ctrl</kbd> + <kbd>C</kbd> simples o jogo não manda os tiers.
 
@@ -172,16 +175,27 @@ Buscas prontas para o baú e para o vendedor: o jogo acende só os itens que ser
 
 #### Path of Building
 
-O programa usa o **Path of Building 2** que você tem instalado, sem abrir a janela dele, para dizer se um item é melhor para a sua build e o que procurar no trade.
+O programa usa o **Path of Building 2** que você tem instalado, sem abrir a janela dele, para mostrar o seu personagem, dizer se um item é melhor para a sua build e o que procurar no trade. A tela tem duas abas: **Build** e **Upgrades**.
 
 **Para começar:**
 
 1. Instale o Path of Building 2. O programa acha a pasta sozinho (ou clique em **Escolher a pasta do PoB2**).
 2. No PoB2, importe o seu personagem e **salve** a build.
-3. Escolha a build na barra de cima da tela. A lista mostra a ascendência e o nível de cada build, para você escolher a certa.
+3. Na aba **Build**, clique em **Usar** na build certa, na lista **Minhas builds**. A lista mostra a classe, o nível e a habilidade principal de cada uma.
 4. Em **Contra**, escolha se as contas usam o inimigo da build, de mapa ou um chefe.
 
-**Upgrades no trade:** escolha o espaço (anel, botas…) na lista da esquerda e, na aba **Busca**, quanto quer gastar. Clique em **Procurar upgrades**: o programa testa cada item à venda na sua build e mostra os melhores primeiro, com o nível requerido de cada um.
+**Aba Build:**
+
+- **O personagem:** retrato da ascendência, classe, nível, habilidade principal, DPS, vida efetiva, vida, escudo de energia e resistências.
+- **Itens equipados** no formato do inventário do jogo, com a imagem e a cor da raridade de cada item. Os nomes ficam numa lista ao lado. Passe o mouse num item para ver o cartão dele, como no jogo, com os modificadores; clique para procurar um upgrade para aquele espaço.
+- **Habilidades da build:** cada habilidade mostra o nível e a qualidade da gema e as gemas de suporte ligadas nela. Escolha a habilidade principal e marque quais contam no **DPS total** (o "Include in Full DPS" do PoB). O programa recalcula na hora e a busca de upgrades passa a valer para essas habilidades.
+- **Evolução da build:** a cada mudança da build (reimportar no PoB, equipar um item, trocar a habilidade), o programa guarda o DPS, a vida efetiva, a vida e o nível e mostra um gráfico ao longo da liga.
+- **Minhas builds:** **Usar**, **Esconder** (some da lista, sem apagar nada do PoB) e **Apagar** (só as importadas e as cópias do Assist; vão para a lixeira). Em **Importar build**, cole um código do PoB ou um link do pobb.in: antes de importar, o programa mostra a classe, a ascendência, o nível e a habilidade principal.
+- **Path of Building:** a pasta, a versão do seu PoB (avisa quando sai uma nova: feche o PoB e clique em **Atualizar o PoB**), **Usar as betas do PoB**, **Comparar no jogo** e os botões **Reimportar no PoB** e **Atualizar do PoB**. Subiu de nível ou mudou a árvore? Clique em **Reimportar no PoB**, reimporte o personagem no PoB2 e salve: o programa se atualiza sozinho.
+
+<img src="imagens/tela-build.webp" alt="Aba Build com o personagem, as habilidades e o inventário" width="100%">
+
+**Aba Upgrades › Procurar no trade:** escolha o espaço (anel, botas…) na faixa de cima e, na aba **Busca**, quanto quer gastar. Ao lado, o quadro **Equipado agora** mostra o item que você usa naquele espaço. Clique em **Procurar upgrades**: o programa testa cada item à venda na sua build e mostra os melhores primeiro, com o nível requerido de cada um.
 
 - Clique num item para ver a carta dele como no jogo e o que muda na sua build. **Comprar** abre o anúncio no site oficial.
 - Na aba **Prioridades**, escolha os modificadores que você quer naquele espaço (ex.: velocidade de movimento nas botas) e deslize de **Evitar** até **Obrigatório**. Baixa, Média e Alta pesam na busca e dão pontos (★) na lista; Obrigatório só traz itens com ele. Os pesos de dano, vida efetiva e outros números também ficam ali.
@@ -189,19 +203,17 @@ O programa usa o **Path of Building 2** que você tem instalado, sem abrir a jan
 - **Só itens que meu personagem já usa** (ligado) busca só itens do nível da sua build.
 - Entre no site de trade (botão **Entrar**) para a busca completa e para ir direto ao esconderijo do vendedor.
 
-**Testar item:** cole qualquer item, em português ou inglês, e veja o que ele muda no dano, na vida, nas resistências e no resto.
+**Aba Upgrades › Onde gastar:** diga quanto quer gastar por item e clique em **Procurar**. O programa procura o melhor upgrade de cada espaço marcado (armas, armaduras e joias; frascos e patuás se você marcar), testa na sua build e mostra um ranking de **qual peça trocar primeiro**: por ganho por divine ou pelo maior ganho. Usa as prioridades e a defesa da base que você escolheu em Procurar no trade. Leva cerca de meio minuto. Passe o mouse no nome para ver o item; **Detalhes** mostra até 3 opções daquele espaço com o cartão, o ganho de DPS e vida efetiva e os botões **Comprar**, **Ir até o hideout** e **Equipei este item**. A pesquisa fica guardada ao trocar de aba ou de tela, até você fazer outra ou clicar em **Limpar pesquisa**.
 
-**Equipei este item:** trocou de item no jogo? Clique nesse botão (em Testar item ou na janela do item). A mudança vai para uma cópia **"(Assist)"** da build, e a sua build original não é alterada. Quando quiser, um botão leva as mudanças para o Path of Building.
+<img src="imagens/tela-onde-gastar.webp" alt="Onde gastar: ranking do melhor upgrade de cada espaço" width="100%">
 
-**Reimportar no PoB:** subiu de nível ou mudou a árvore? Clique em **Reimportar no PoB**, reimporte o personagem no PoB2 e salve. O programa se atualiza sozinho.
+**Aba Upgrades › Testar um item:** cole qualquer item, em português ou inglês, e veja o que ele muda no dano, na vida, nas resistências e no resto.
 
-**Atualizar o PoB:** a barra da build mostra a versão do seu Path of Building e avisa quando sai uma nova. Feche o PoB e clique em **Atualizar o PoB**: ele se atualiza sozinho e o programa já passa a usar o PoB novo. Com **Usar as betas do PoB** (ligado), você recebe antes as classes, a árvore e os itens novos da liga.
+**Equipei este item:** trocou de item no jogo? Clique nesse botão (em Testar um item ou na janela do item). A mudança vai para uma cópia **"(Assist)"** da build, e a sua build original não é alterada. Quando quiser, **Levar para o PoB** grava as mudanças no Path of Building.
 
-**Importar build:** cole um código do PoB ou um link do pobb.in. Antes de importar, o programa mostra a classe, a ascendência, o nível e a habilidade principal da build.
+<img src="imagens/pob.webp" alt="Upgrades no trade: espaços da build, busca e o item equipado agora" width="100%">
 
-<img src="imagens/pob.webp" alt="Upgrades no trade testados na build" width="100%">
-
-> **Dica:** deixe a habilidade principal de dano selecionada no PoB2 antes de salvar, para o dano ser calculado certo.
+> **Dica:** confira em **Habilidades da build** se a habilidade principal e as marcadas em DPS total são as de dano da sua build, para as contas saírem certas.
 
 #### Unções
 
@@ -298,19 +310,19 @@ No jogo, vá em **Opções › Jogo › Filtro de itens**, escolha o filtro inst
 <details>
 <summary><b>Minha build mostra dano zero ou errado</b></summary>
 
-Abra a build no Path of Building 2, selecione a habilidade principal de dano e salve. O programa usa a habilidade que estiver selecionada.
+Em **Minha build › Build**, no quadro **Habilidades da build**, escolha a habilidade principal de dano e marque em **DPS total** as que causam dano. O programa recalcula na hora. Se preferir, faça o mesmo no Path of Building 2 e salve.
 </details>
 
 <details>
 <summary><b>O programa não acha o Path of Building</b></summary>
 
-Em **Minha build › Build e PoB**, clique em **Escolher a pasta do PoB2** e aponte a pasta onde está o `Path of Building-PoE2.exe`.
+Em **Minha build › Build**, no quadro **Path of Building**, clique em **Escolher a pasta do PoB2** e aponte a pasta onde está o `Path of Building-PoE2.exe`.
 </details>
 
 <details>
 <summary><b>O botão de ir ao esconderijo do vendedor não aparece</b></summary>
 
-Ele só aparece em itens de compra imediata e quando você entrou no site de trade pelo programa: botão **Entrar**, em **Minha build › Upgrades no trade**.
+Ele só aparece em itens de compra imediata e quando você entrou no site de trade pelo programa: botão **Entrar**, em **Minha build › Upgrades**.
 </details>
 
 <details>
