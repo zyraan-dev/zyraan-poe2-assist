@@ -2,6 +2,27 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 8 (17 de dezembro de 2026)
+
+A tela **Minha build** ganhou um layout novo, mais compacto, e a busca de upgrades passou a dar os mesmos números do Path of Building.
+
+- **Minha build, layout novo:**
+  - **barra da build** no topo de todas as abas: retrato, nome, DPS, vida efetiva, vida, escudo de energia, **Contra**, **Trocar build** e **Ajustes do PoB**;
+  - **quatro abas numa linha só:** **Visão geral**, **Procurar upgrade**, **Onde gastar** e **Testar item**, com o botão **Entrar** do site de trade à direita;
+  - **Visão geral:** itens equipados à esquerda; habilidades, Minhas builds e Evolução da build à direita, tudo numa tela sem rolar;
+  - **Procurar upgrade:** filtros numa linha e três colunas (os espaços, a lista de resultados e o item escolhido ao lado do equipado). A busca fica guardada por espaço (o número ao lado do espaço mostra quantos upgrades achou) e continua lá ao trocar de aba;
+  - **Onde gastar:** tabela com o melhor upgrade de cada espaço e, ao lado, o item da linha clicada com até 3 opções e os botões;
+  - **Testar item:** cole o item à esquerda e veja à direita o item testado ao lado do equipado, com DPS e vida efetiva antes → depois;
+  - **Importar build** e **Ajustes do PoB** abrem numa janela por cima da tela; Esc fecha.
+- **Runas no cálculo, como no Path of Building:** a busca de upgrades coloca as runas (e a unção, no amuleto) do item que você usa no item do trade antes de calcular, como o PoB faz. Antes o mesmo item podia dar números bem diferentes no Assist e no PoB. No detalhe aparece **"Com as suas runas de …"** e, embaixo, o resultado **como vendido**; na lista, um ◆ marca os itens que receberam as runas. Só recebe as runas o item que tem encaixes. **Equipei este item** e **Copiar item** continuam usando o item como vendido.
+- **Prioridades com prefixos, sufixos e faixa de valor:**
+  - caixa de busca que filtra os modificadores a cada letra (várias palavras, sem acento, em português ou inglês);
+  - a lista vem separada em **Prefixos**, **Sufixos** e **Outros** (implícitos, corrompidos e somas), com quanto cada modificador rola naquele tipo de item;
+  - cada modificador escolhido tem **de [mín] até [máx]**: dá para pedir "a partir de 2" ou "de 2 até 4". Em **Obrigatório** e **Evitar** a faixa vai direto para a busca do site; em Baixa, Média e Alta o item só ganha os pontos quando o valor está na faixa.
+- **"?" com a explicação:** títulos como **Escolhidos**, **O que conta como melhor** e **Testar item** têm um "?" pequeno; passe o mouse para ler a explicação, sem texto ocupando a tela.
+- **Escala da interface que funciona de verdade:** em **Configurações › Aparência › Escala da interface**, o valor agora muda tudo (textos, botões e painéis). O padrão ficou cerca de 15% menor, cabendo mais coisa sem rolar, e a faixa vai de 80% a 140%. Quem estava no padrão antigo passa para o novo sozinho; quem tinha escolhido outro valor fica como estava.
+- **F7 abre o Assist por cima do jogo** e **F7 de novo** volta ao jogo. Funciona só com o jogo em foco e pode ser trocado em **Configurações › Atalhos**. Segurar Esc continua funcionando.
+
 ## 0.2.0 beta 7 (13 de dezembro de 2026)
 
 A tela **Minha build** foi refeita: uma aba para a sua build e outra só para upgrades.
