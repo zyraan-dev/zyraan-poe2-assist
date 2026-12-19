@@ -2,116 +2,116 @@
  "a1-01": {
   "title": "Defeat The Bloated Miller",
   "notes": [
-   "Follow the riverbank to the mill."
+   "Stick to the river's edge until you reach the mill."
   ]
  },
  "a1-02": {
-  "title": "Talk to Renly and head out to Clearfell",
+  "title": "Speak with Renly, then set off for Clearfell",
   "notes": [
-   "Since you are in town, check what the vendors have."
+   "While you are in town, browse what the vendors are selling."
   ]
  },
  "a1-05": {
   "title": "Defeat Beira of the Rotten Pack",
   "notes": [
-   "Activate the Clearfell waypoint on the way."
+   "Unlock the Clearfell waypoint along the way."
   ]
  },
  "a1-06": {
-  "title": "Activate the waypoint and follow the river to The Red Vale",
+  "title": "Unlock the waypoint and follow the river down to The Red Vale",
   "notes": [
-   "Note the entrance to The Grim Tangle (glowing mushrooms) for later."
+   "Keep The Grim Tangle entrance (glowing mushrooms) in mind: you come back to it later."
   ]
  },
  "a1-07": {
-  "title": "Destroy the 3 obelisks and take the runes",
+  "title": "Smash the 3 obelisks and collect the runes",
   "notes": [
-   "The Rust King guards the last obelisk.",
-   "Return to town by portal."
+   "The last obelisk is defended by The Rust King.",
+   "Open a portal back to town."
   ]
  },
  "a1-08": {
-  "title": "Hand the runes to Renly",
+  "title": "Bring the runes to Renly",
   "notes": [
-   "Use the waypoint to The Grelwood."
+   "Take the waypoint back to The Grelwood."
   ]
  },
  "a1-09": {
-  "title": "Break the 3 rune seals on the ancient tree",
+  "title": "Shatter the 3 rune seals on the ancient tree",
   "notes": [
-   "No need to go back to town: take the waypoint to The Grim Tangle and summon Una there."
+   "Skip the trip to town: take the waypoint to The Grim Tangle and summon Una from there."
   ]
  },
  "a1-11": {
-  "title": "Summon Una and go through The Grim Tangle"
+  "title": "Summon Una, then make your way through The Grim Tangle"
  },
  "a1-12": {
-  "title": "Activate the waypoint and enter the Tomb of the Consort"
+  "title": "Unlock the waypoint and go into the Tomb of the Consort"
  },
  "a1-13": {
-  "title": "Defeat Asinia and take the first key"
+  "title": "Defeat Asinia and claim the first key"
  },
  "a1-14": {
   "title": "Enter the Mausoleum of the Praetor"
  },
  "a1-15": {
-  "title": "Defeat Draven and take the second key"
+  "title": "Defeat Draven and claim the second key"
  },
  "a1-16": {
   "title": "Open the gate and defeat Lachlann",
   "notes": [
-   "He drops a reward ring.",
-   "Return to town and talk to Una."
+   "When he dies, he drops a ring as a reward.",
+   "Then go back to town and speak with Una."
   ]
  },
  "a1-17": {
-  "title": "Talk to Una and go to Hunting Grounds"
+  "title": "Speak with Una, then set off for Hunting Grounds"
  },
  "a1-18": {
-  "title": "Defeat The Crowbell and head to Freythorn",
+  "title": "Defeat The Crowbell and move on to Freythorn",
   "notes": [
-   "Activate the waypoint and note the entrance to Ogham Farmlands."
+   "Unlock the waypoint and keep the Ogham Farmlands entrance in mind."
   ]
  },
  "a1-19": {
   "title": "Complete the rituals and defeat The King in the Mists",
   "notes": [
-   "Each finished ritual points to the next one.",
-   "Use the waypoint to Ogham Farmlands."
+   "Finishing a ritual shows you where the next one is.",
+   "Take the waypoint over to Ogham Farmlands."
   ]
  },
  "a1-20": {
-  "title": "Find Una's lute and head to Ogham Village",
+  "title": "Track down Una's lute, then go on to Ogham Village",
   "notes": [
-   "The roads lead to the house with the lute."
+   "Following the roads takes you to the house where the lute is."
   ]
  },
  "a1-21": {
   "title": "Defeat The Executioner",
   "notes": [
-   "Take the village waypoint."
+   "Activate the village waypoint."
   ]
  },
  "a1-22": {
-  "title": "Cross the walls to Ogham Manor"
+  "title": "Cross the walls and make your way to Ogham Manor"
  },
  "a1-23": {
-  "title": "Defeat Candlemass and the Count Geonor",
+  "title": "Defeat Candlemass and then the Count Geonor",
   "notes": [
-   "End of Act 1. Talk to the NPCs and set sail for Act 2."
+   "Act 1 complete. Speak with the NPCs and sail on to Act 2."
   ]
  },
  "a2-01": {
-  "title": "Cross Vastiri Outskirts and defeat Rathbreaker"
+  "title": "Cross Vastiri Outskirts and take down Rathbreaker"
  },
  "a2-02": {
-  "title": "Talk to Zarka and head to Mawdun Quarry",
+  "title": "Speak with Zarka, then set off for Mawdun Quarry",
   "notes": [
-   "Use the caravan map to travel."
+   "You get around using the caravan's map."
   ]
  },
  "a2-03": {
-  "title": "Cross the quarry to Mawdun Mine"
+  "title": "Cross the quarry and make your way to Mawdun Mine"
  },
  "a2-04": {
   "title": "Defeat Rudja, the Dread Engineer"
@@ -122,14 +122,14 @@
  "a2-06": {
   "title": "Defeat Balbala, the Traitor",
   "notes": [
-   "Take the waypoint at the end."
+   "Activate the waypoint at the end of the area."
   ]
  },
  "a2-07": {
   "title": "Travel to Halani Gates"
  },
  "a2-08": {
-  "title": "Cross Halani Gates and face Jamanra"
+  "title": "Cross Halani Gates and fight Jamanra"
  },
  "a2-09": {
   "title": "Travel to Keth"
@@ -138,10 +138,10 @@
   "title": "Defeat Kabala, Constrictor Queen"
  },
  "a2-11": {
-  "title": "Cross Lost City to Buried Shrines"
+  "title": "Cross Lost City and continue to Buried Shrines"
  },
  "a2-12": {
-  "title": "Defeat Azarian and take the Essence of Water"
+  "title": "Defeat Azarian and collect the Essence of Water"
  },
  "a2-13": {
   "title": "Travel to Mastodon Badlands"
@@ -150,13 +150,13 @@
   "title": "Cross to The Bone Pits"
  },
  "a2-15": {
-  "title": "Defeat Iktab and Ekbab and take the reliquary"
+  "title": "Defeat Iktab and Ekbab and claim the reliquary"
  },
  "a2-16": {
   "title": "Travel to Valley of the Titans"
  },
  "a2-17": {
-  "title": "Activate the reliquary and enter the Titan Grotto"
+  "title": "Trigger the reliquary and go into the Titan Grotto"
  },
  "a2-18": {
   "title": "Defeat Zalmarath, the Colossus"
@@ -165,7 +165,7 @@
   "title": "Travel to Deshar"
  },
  "a2-20": {
-  "title": "Find the final letter and follow the Path of Mourning"
+  "title": "Locate the last letter and walk the Path of Mourning"
  },
  "a2-21": {
   "title": "Climb to Spires of Deshar"
@@ -174,46 +174,46 @@
   "title": "Defeat Tor Gul, the Defiler"
  },
  "a2-23": {
-  "title": "Get ready and head to The Dreadnought"
+  "title": "Get prepared, then set off for The Dreadnought"
  },
  "a2-24": {
   "title": "Defeat Jamanra, the Abomination",
   "notes": [
-   "End of Act 2."
+   "Act 2 complete."
   ]
  },
  "a3-01": {
   "title": "Cross Sandswept Marsh"
  },
  "a3-02": {
-  "title": "Talk to Alva and head to Jungle Ruins"
+  "title": "Speak with Alva, then set off for Jungle Ruins"
  },
  "a3-03": {
   "title": "Defeat Mighty Silverfist"
  },
  "a3-05": {
-  "title": "Cross Infested Barrens to Chimeral Wetlands",
+  "title": "Cross Infested Barrens and continue to Chimeral Wetlands",
   "notes": [
-   "Note the entrance to Jiquani's Machinarium."
+   "Keep the Jiquani's Machinarium entrance in mind."
   ]
  },
  "a3-06": {
   "title": "Defeat Xyclucian, the Chimera"
  },
  "a3-07": {
-  "title": "Defeat Blackjaw and take the Small Soul Cores"
+  "title": "Defeat Blackjaw and collect the Small Soul Cores"
  },
  "a3-08": {
-  "title": "Defeat Zicoatl and take the medallion"
+  "title": "Defeat Zicoatl and claim the medallion"
  },
  "a3-11": {
   "title": "Travel to Matlan Waterways"
  },
  "a3-12": {
-  "title": "Open the sluice gates and head to Drowned City"
+  "title": "Unlock the sluice gates, then make for Drowned City"
  },
  "a3-13": {
-  "title": "Find the entrance to Apex of Filth"
+  "title": "Look for the way into Apex of Filth"
  },
  "a3-14": {
   "title": "Defeat The Queen of Filth"
@@ -228,19 +228,19 @@
   "title": "Defeat Viper Napuatzi in Utzaal"
  },
  "a3-18": {
-  "title": "Cross Aggorat to Black Chambers"
+  "title": "Cross Aggorat and continue to Black Chambers"
  },
  "a3-19": {
   "title": "Defeat Doryani",
   "notes": [
-   "End of Act 3."
+   "Act 3 complete."
   ]
  },
  "a4-01": {
-  "title": "Explore Kingsmarch and take the boat to Isle of Kin"
+  "title": "Look around Kingsmarch, then take the ship to Isle of Kin"
  },
  "a4-02": {
-  "title": "Cross Isle of Kin to Volcanic Warrens"
+  "title": "Cross Isle of Kin and continue to Volcanic Warrens"
  },
  "a4-03": {
   "title": "Complete Volcanic Warrens"
@@ -249,7 +249,7 @@
   "title": "Sail to Kedge Bay"
  },
  "a4-05": {
-  "title": "Cross Kedge Bay to Journey's End"
+  "title": "Cross Kedge Bay and continue to Journey's End"
  },
  "a4-06": {
   "title": "Complete Journey's End"
@@ -291,18 +291,18 @@
   "title": "Sail to Arastas"
  },
  "a4-19": {
-  "title": "Cross Arastas to The Excavation"
+  "title": "Cross Arastas and continue to The Excavation"
  },
  "a4-20": {
-  "title": "Cross the excavation to Ngakanu"
+  "title": "Cross the excavation and continue to Ngakanu"
  },
  "a4-21": {
-  "title": "Cross Ngakanu to Heart of the Tribe"
+  "title": "Cross Ngakanu and continue to Heart of the Tribe"
  },
  "a4-22": {
   "title": "Complete Heart of the Tribe",
   "notes": [
-   "End of Act 4. Go back to Kingsmarch and head to Oriath Harbour: Act 5 starts there."
+   "Act 4 complete. Return to Kingsmarch and go to Oriath Harbour, where Act 5 begins."
   ]
  },
  "a5-01": {
