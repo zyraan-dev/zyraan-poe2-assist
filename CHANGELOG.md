@@ -2,6 +2,17 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 12 (19 de dezembro de 2026)
+
+Price check que entende bem mais modificadores, em inglês e em português. Conferido contra todos os itens únicos do poe.ninja e todos os afixos, essências, runas e implícitos que os itens podem ter.
+
+- **Modificadores com a palavra oposta:** quando o item diz "reduced", "less", "slower" ou "fewer" e o site do trade só conhece "increased", "more", "faster" ou "additional", o Assist busca pelo modificador do site com o sinal trocado. Ex.: **Mamute Enjaulado** ("Melee Skills have 50% reduced Detonation Time"), "Minions Revive 40% slower", "30% slower start of Energy Shield Recharge".
+- **Modificadores com número fixo no texto:** "+21 to Spirit while you have at least 200 Dexterity", "1% increased Attack Speed per 10 Dexterity", "+1 to Armour per Strength" e parecidos agora entram na busca.
+- **Modificadores de duas linhas:** os que o jogo quebra em duas linhas (Headhunter, The Fallen Formation e outros) são reconhecidos inteiros.
+- **Habilidade concedida:** "Grants Skill: Level 11 Bone Blast" de varinhas, cajados, cetros, escudos e amuletos entra na busca (antes ficava como "o site não entendeu 1 linha"). Com o jogo em português, "Concede Habilidade: … nível 11" também.
+- **Jogo em português:** modificadores que o site escreve diferente do jogo, ou deixou em inglês, agora são entendidos: eficiência de reserva de espírito, chance de perfurar, espaços de patuá, usos de recarga de granadas e armadilhas, venenos "mais devagar" e o roubo de vida e de mana das runas.
+- **Resultado:** linhas de único que o price check não entendia caíram de 247 para 67 (as que sobram são modificadores que o site não deixa buscar, como "No Physical Damage"); afixos e implícitos de itens comuns não entendidos caíram pela metade em inglês.
+
 ## 0.2.0 beta 11 (19 de dezembro de 2026)
 
 Primeira versão pública desde a beta 8: traz tudo da beta 9 e da beta 10 (abaixo), mais um app escrito por dentro do zero, a licença nova e várias correções.
