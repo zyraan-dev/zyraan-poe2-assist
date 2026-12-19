@@ -1,0 +1,52 @@
+# Banco de preços do Zyraan PoE2 Assist: de hora em hora baixa os preços do poe.ninja e publica no ramo "precos".
+# Vai para o repositório zyraan-dev/zyraan-poe2-assist como .github/workflows/precos.yml, junto com
+# precos/coletar-precos.mjs (cópia de scripts/precos/coletar-precos.mjs). Detalhes: docs/price-check-unicos.md, seção 5.
+name: Preços (poe.ninja)
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precos
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Coleta anterior (página que falhar fica com ela)
+        run: |
+          if git fetch --depth=1 origin precos; then
+            git worktree add --detach anteriores FETCH_HEAD
+          else
+            mkdir -p anteriores
+          fi
+
+      - name: Coletar do poe.ninja
+        run: node precos/coletar-precos.mjs saida anteriores
+
+      # Um commit só, sempre substituído: o ramo não cresce a cada hora.
+      - name: Publicar no ramo precos
+        working-directory: saida
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -q --orphan precos
+          git add -A
+          git commit -q -m "Preços do poe.ninja $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:precos
