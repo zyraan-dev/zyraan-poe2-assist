@@ -1,5 +1,5 @@
 {
- "version": 202612190021,
+ "version": 202612190206,
  "minApp": "0.1.1",
  "league": "Conquerors of Wraeclast",
  "files": {
@@ -100,6 +100,7 @@
   "icons.json": "256d9b9c73b88fb163be32283f107e308aa087788e28b0f99bc8833d1df4c568",
   "item-art.json": "d8a09f5ec97d69f132fd7a0572ed69cb554054745cf4a2662e179545bd2142af",
   "map-mods.json": "75861643f15c9291c5d04e37573f348be8db4aaf88fa66684b25b1ec161d4e4a",
+  "mods-pt.json": "331f8a21cc67c184b79623cccb827085a413817d5881dc672524bc9ee70a38a9",
   "names-pt.json": "bd8cafefa3bd975244ca8c17baf70e6a13ff003e2cbc93e7f662bbb0d55c182e",
   "quests.json": "72bf78820a73e047e76467870ac2746dae24f323988457568d9a1bbed9038662",
   "regex/amulets.json": "3424e102dea501f4d8d90746edb3016d31259be4d1223d0c44a0ca606d8f1934",
