@@ -1,5 +1,5 @@
 {
- "_source": "Guia de buffs de campanha (comunidade) conferido com o poe2db. Escrito à mão para este projeto.",
+ "_source": "Bônus permanentes da campanha, levantados pela comunidade e conferidos no poe2db. Texto próprio deste projeto.",
  "bonuses": [
   {
    "act": 1,
@@ -7,7 +7,7 @@
    "title": "+10% Cold Resistance",
    "where": "Clearfell",
    "area": "g1_2",
-   "how": "Derrote Beira of the Rotten Pack e use a Head of the Winter Wolf.",
+   "how": "Vença Beira of the Rotten Pack e depois use a Head of the Winter Wolf.",
    "value": 10
   },
   {
@@ -16,7 +16,7 @@
    "title": "+2 pontos passivos",
    "where": "Hunting Grounds",
    "area": "g1_11",
-   "how": "Derrote The Crowbell e use o Book of Specialisation.",
+   "how": "Vença The Crowbell e depois use o Book of Specialisation.",
    "value": 2
   },
   {
@@ -25,7 +25,7 @@
    "title": "+30 Spirit",
    "where": "Freythorn",
    "area": "g1_12",
-   "how": "Faça os três rituais da área e o ritual final. Derrote The King in the Mists e use o Gembloom Skull. Ele também dá uma Uncut Spirit Gem nível 4.",
+   "how": "Conclua os três rituais espalhados pela área e depois o ritual final. Vença The King in the Mists e use o Gembloom Skull. De quebra, ele deixa uma Uncut Spirit Gem de nível 4.",
    "value": 30
   },
   {
@@ -34,7 +34,7 @@
    "title": "+2 pontos passivos",
    "where": "Ogham Farmlands",
    "area": "g1_13_1",
-   "how": "Pegue Una's Lute na cabana, entregue pra Una em Clearfell Encampment e use o Book of Specialisation.",
+   "how": "Na cabana, pegue Una's Lute, leve até a Una em Clearfell Encampment e use o Book of Specialisation.",
    "value": 2
   },
   {
@@ -59,7 +59,7 @@
    "title": "+2 pontos passivos",
    "where": "Keth",
    "area": "g2_4_1",
-   "how": "Derrote Kabala, Constrictor Queen e use o Book of Specialisation. Aproveite pra pegar o Kabala Clan Relic, que cai dos inimigos da área. Ele também pode cair em The Lost City.",
+   "how": "Vença Kabala, Constrictor Queen e use o Book of Specialisation. Os inimigos da área derrubam o Kabala Clan Relic, então já pegue enquanto está lá. Ele também pode aparecer em The Lost City.",
    "value": 2
   },
   {
@@ -76,7 +76,7 @@
    "title": "+1 Charm Slot e bônus de Charm",
    "where": "Valley of the Titans",
    "area": "g2_6",
-   "how": "Coloque o Kabala Clan Relic e o Sun Clan Relic no altar perto do waypoint. Você ganha +1 Charm Slot e escolhe um dos efeitos abaixo. Dá pra trocar o efeito voltando ao altar.",
+   "how": "Ponha o Kabala Clan Relic e o Sun Clan Relic no altar ao lado do waypoint. Isso libera +1 Charm Slot e um dos efeitos abaixo, à sua escolha. Para mudar o efeito, é só voltar ao altar.",
    "options": [
     "30% increased Charm Charges gained",
     "30% increased Charm Effect Duration"
@@ -88,7 +88,7 @@
    "title": "+2 pontos passivos",
    "where": "Deshar",
    "area": "g2_8",
-   "how": "Pegue a Final Letter no Fallen Dekhara, na base de uma das torres funerárias. Entregue a carta pra Shambrin na Ardura Caravan e use o Book of Specialisation.",
+   "how": "A Final Letter está com o Fallen Dekhara, aos pés de uma das torres funerárias. Leve a carta até Shambrin na Ardura Caravan e use o Book of Specialisation.",
    "value": 2
   },
   {
@@ -97,7 +97,7 @@
    "title": "+10% Lightning Resistance",
    "where": "The Spires of Deshar",
    "area": "g2_9_2",
-   "how": "Interaja com o santuário Sisters of Garukhan pra receber o bônus.",
+   "how": "O bônus vem ao interagir com o santuário Sisters of Garukhan.",
    "value": 10
   },
   {
@@ -106,7 +106,7 @@
    "title": "Lesser Jeweller's Orb",
    "where": "Sandswept Marsh",
    "area": "g3_1",
-   "how": "Encontre o Orok Campfire e abra o Basket pra pegar o Orb garantido."
+   "how": "Procure o Orok Campfire e abra o Basket: o Orb sai garantido."
   },
   {
    "act": 3,
@@ -114,22 +114,22 @@
    "title": "+2 pontos passivos",
    "where": "Jungle Ruins",
    "area": "g3_3",
-   "how": "Derrote Mighty Silverfist e use o Book of Specialisation.",
+   "how": "Vença Mighty Silverfist e depois use o Book of Specialisation.",
    "value": 2
   },
   {
    "act": 3,
    "cat": "choice",
-   "title": "Poção permanente à escolha",
+   "title": "Poção permanente (escolha 1)",
    "where": "The Venom Crypts",
    "area": "g3_4",
-   "how": "Pegue o Corpse-snake Venom no cadáver em Den of the Serpent Priestess. Entregue pra Servi em Ziggurat Encampment, escolha uma poção e use-a.",
+   "how": "No Den of the Serpent Priestess, tire o Corpse-snake Venom do cadáver. Leve até Servi em Ziggurat Encampment, escolha a poção que quiser e use.",
    "options": [
     "Stone · 25% increased Stun Threshold",
     "Veil · 30% increased Elemental Ailment Threshold",
     "Clarity · 25% increased Mana Regeneration Rate"
    ],
-   "warn": "A escolha é definitiva. Confira o que sua build precisa antes de escolher."
+   "warn": "Não dá para desfazer a escolha. Veja do que sua build precisa antes."
   },
   {
    "act": 3,
@@ -137,7 +137,7 @@
    "title": "+10% Fire Resistance",
    "where": "Jiquani's Machinarium",
    "area": "g3_6_1",
-   "how": "Use um Small Soul Core pra abrir The Oubliette. Derrote Blackjaw, the Remnant e use The Flame Core.",
+   "how": "Abra The Oubliette gastando um Small Soul Core. Vença Blackjaw, the Remnant e use The Flame Core.",
    "value": 10
   },
   {
@@ -146,7 +146,7 @@
    "title": "+30 Spirit",
    "where": "The Azak Bog",
    "area": "g3_7",
-   "how": "Derrote Ignagduk, the Bog Witch e use o Gemrot Skull. Ele também dá uma Uncut Spirit Gem nível 10.",
+   "how": "Vença Ignagduk, the Bog Witch e use o Gemrot Skull. De quebra, ela deixa uma Uncut Spirit Gem de nível 10.",
    "value": 30
   },
   {
@@ -163,7 +163,7 @@
    "title": "+2 pontos passivos",
    "where": "Aggorat",
    "area": "g3_16",
-   "how": "Pegue o Sacrificial Heart dos inimigos em Utzaal ou Aggorat. No altar de Blood Sacrifice, pegue a Sacrificial Dagger, coloque o coração no altar e interaja pra sacrificá-lo.",
+   "how": "Os inimigos de Utzaal ou Aggorat derrubam o Sacrificial Heart. No altar de Blood Sacrifice, pegue a Sacrificial Dagger, ponha o coração sobre o altar e interaja para sacrificá-lo.",
    "value": 2
   },
   {
@@ -172,7 +172,7 @@
    "title": "+2 pontos passivos",
    "where": "Journey's End",
    "area": "g4_2_2",
-   "how": "Derrote Omniphobia, Fear Manifest na quest Dark Mists. Fale com Tujen em Kingsmarch e use o Mist-shrouded Tome.",
+   "how": "Na quest Dark Mists, vença Omniphobia, Fear Manifest. Depois converse com Tujen em Kingsmarch e use o Mist-shrouded Tome.",
    "value": 2
   },
   {
@@ -181,21 +181,21 @@
    "title": "5% increased maximum Mana",
    "where": "Eye of Hinekora",
    "area": "g4_4_1",
-   "how": "Passe pelos três testes e preste respeito a Navali no Silent Hall. Você também recebe uma Greater Mind Rune."
+   "how": "Supere as três provas e preste homenagem a Navali no Silent Hall. Uma Greater Mind Rune vem junto."
   },
   {
    "act": 4,
    "cat": "choice",
-   "title": "3 tatuagens permanentes",
+   "title": "Três tatuagens permanentes",
    "where": "Halls of the Dead",
    "area": "g4_4_2",
-   "how": "Complete os três testes. Em cada um, leve a Blank Tattoo ao Totem of Hinekora, escolha um bônus e use a tatuagem.",
+   "how": "Faça as três provas. Em cada uma, leve a Blank Tattoo até o Totem of Hinekora, escolha o bônus e use a tatuagem.",
    "options": [
     "Tawhoa: +5 Dexterity ou +5% Lightning Resistance",
     "Tasalio: +5 Intelligence ou +5% Cold Resistance",
     "Ngamahu: +5 Strength ou +5% Fire Resistance"
    ],
-   "warn": "As três escolhas são definitivas."
+   "warn": "Nenhuma das três escolhas pode ser desfeita."
   },
   {
    "act": 4,
@@ -203,16 +203,16 @@
    "title": "+2 pontos passivos",
    "where": "Halls of the Dead",
    "area": "g4_4_2",
-   "how": "Trial of the Ancestors: derrote Yama The White em Halls of the Dead e pegue a Silver Coin. Atravesse o portal, fale com Navali, receba a Tattoo of Hinekora e use-a.",
+   "how": "Trial of the Ancestors: em Halls of the Dead, vença Yama The White e pegue a Silver Coin. Passe pelo portal, converse com Navali, receba a Tattoo of Hinekora e use.",
    "value": 2
   },
   {
    "act": 4,
    "cat": "choice",
-   "title": "Bônus de Flask à escolha",
+   "title": "Bônus de Flask (escolha 1)",
    "where": "Abandoned Prison",
    "area": "g4_5_1",
-   "how": "Use a Chapel Key pra abrir The Chapel. Na Goddess of Justice, escolha um bônus. Dá pra trocar voltando à estátua.",
+   "how": "Abra The Chapel com a Chapel Key. Na Goddess of Justice, escolha um bônus; para trocar, é só voltar à estátua.",
    "options": [
     "30% increased Life Recovery from Flasks",
     "30% increased Mana Recovery from Flasks"
@@ -221,15 +221,15 @@
   {
    "act": 4,
    "cat": "choice",
-   "title": "Bônus de defesa à escolha",
+   "title": "Bônus defensivo (escolha 1)",
    "where": "Whakapanu Island",
    "area": "g4_3_1",
-   "how": "Derrote The Great White One e entregue o Shark Fin pra Kaimana em Ngakanu ou Kingsmarch, conforme seu progresso. Escolha uma Lesson e use-a.",
+   "how": "Vença The Great White One e leve o Shark Fin até Kaimana, em Ngakanu ou em Kingsmarch, dependendo de onde você está na história. Escolha uma Lesson e use.",
    "options": [
     "Kaom's Lesson: 30% increased Global Armour, Evasion and Energy Shield",
     "Rakiata's Lesson: 15% of Armour also applies to Elemental Damage, Gain Deflection Rating equal to 12% of Evasion Rating e 12% faster start of Energy Shield Recharge"
    ],
-   "warn": "A escolha da Lesson é definitiva."
+   "warn": "Não dá para trocar a Lesson depois de escolher."
   },
   {
    "act": 5,

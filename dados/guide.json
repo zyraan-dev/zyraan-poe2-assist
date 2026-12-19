@@ -2,11 +2,11 @@
   "meta": {
     "name": "Zyraan PoE2 Assist — Campanha PoE2",
     "version": "0.2.0",
-    "license": "MIT",
+    "license": "Todos os direitos reservados (ver LICENSE)",
     "authors": [
       "Zyraan PoE2 Assist"
     ],
-    "note": "Guia escrito do zero para este projeto. Rota conferida com as áreas e missões do poe2db; revisões da comunidade são bem-vindas."
+    "note": "Roteiro próprio do Zyraan PoE2 Assist, com áreas e missões conferidas no poe2db. Sugestões da comunidade são bem-vindas."
   },
   "acts": [
     {
@@ -19,17 +19,17 @@
           "title": "Derrote The Bloated Miller",
           "target": "g1_town",
           "notes": [
-            "Siga a margem do rio até o moinho."
+            "Vá pela beira do rio até chegar ao moinho."
           ]
         },
         {
           "id": "a1-02",
           "area": "g1_town",
           "kind": "quest",
-          "title": "Fale com Renly e saia para Clearfell",
+          "title": "Converse com o Renly e parta para Clearfell",
           "target": "g1_2",
           "notes": [
-            "Aproveite que está na cidade e veja o que há no(s) vendedor(es)."
+            "Já que está na cidade, dê uma olhada no que os vendedores têm."
           ],
           "rewards": [
             {
@@ -46,7 +46,7 @@
           "title": "Derrote Beira of the Rotten Pack",
           "target": "g1_4",
           "notes": [
-            "Ative o waypoint de Clearfell no caminho."
+            "No caminho, libere o waypoint de Clearfell."
           ],
           "optionals": [
             {
@@ -60,8 +60,8 @@
               "area": "g1_3"
             },
             {
-              "text": "Acampamento misterioso",
-              "en": "Mysterious Camp",
+              "text": "Acampamento estranho",
+              "en": "Strange campsite",
               "items": "Uncut Skill Gem"
             }
           ],
@@ -77,10 +77,10 @@
           "id": "a1-06",
           "area": "g1_4",
           "kind": "travel",
-          "title": "Ative o waypoint e siga o rio até The Red Vale",
+          "title": "Libere o waypoint e acompanhe o rio até The Red Vale",
           "target": "g1_5",
           "notes": [
-            "Anote a entrada de The Grim Tangle (cogumelos brilhantes) para depois."
+            "Repare na entrada de The Grim Tangle (cogumelos brilhantes): você volta nela depois."
           ],
           "optionals": [
             {
@@ -89,8 +89,8 @@
               "items": "Uncut Skill Gem"
             },
             {
-              "text": "Cabana da bruxa",
-              "en": "Witch's Hut",
+              "text": "Casebre da bruxa",
+              "en": "The witch's shack",
               "items": "Flasks, Uncut Support Gem"
             }
           ]
@@ -99,11 +99,11 @@
           "id": "a1-07",
           "area": "g1_5",
           "kind": "quest",
-          "title": "Destrua os 3 obeliscos e pegue as runas",
+          "title": "Quebre os 3 obeliscos e recolha as runas",
           "target": "g1_town",
           "notes": [
-            "The Rust King guarda o último obelisco.",
-            "Volte à cidade por portal."
+            "O último obelisco é protegido por The Rust King.",
+            "Abra um portal para voltar à cidade."
           ],
           "optionals": [
             {
@@ -117,10 +117,10 @@
           "id": "a1-08",
           "area": "g1_town",
           "kind": "quest",
-          "title": "Entregue as runas a Renly",
+          "title": "Leve as runas até o Renly",
           "target": "g1_4",
           "notes": [
-            "Use o waypoint para The Grelwood."
+            "Volte para The Grelwood pelo waypoint."
           ],
           "rewards": [
             {
@@ -134,17 +134,17 @@
           "id": "a1-09",
           "area": "g1_4",
           "kind": "quest",
-          "title": "Quebre os 3 selos rúnicos na árvore antiga",
+          "title": "Destrua os 3 selos de runa da árvore antiga",
           "target": "g1_6",
           "notes": [
-            "Não precisa voltar à cidade: use o waypoint para The Grim Tangle e chame a Una lá."
+            "Nem precisa passar na cidade: pegue o waypoint até The Grim Tangle e chame a Una de lá."
           ]
         },
         {
           "id": "a1-11",
           "area": "g1_6",
           "kind": "travel",
-          "title": "Chame a Una e atravesse The Grim Tangle",
+          "title": "Chame a Una e cruze The Grim Tangle",
           "target": "g1_7",
           "optionals": [
             {
@@ -158,12 +158,12 @@
           "id": "a1-12",
           "area": "g1_7",
           "kind": "travel",
-          "title": "Ative o waypoint e entre no Tomb of the Consort",
+          "title": "Libere o waypoint e vá para dentro do Tomb of the Consort",
           "target": "g1_9",
           "optionals": [
             {
-              "text": "Ruína antiga (borda do mapa)",
-              "en": "Ancient Ruin (map edge)",
+              "text": "Ruínas antigas (no canto do mapa)",
+              "en": "Old ruins (edge of the map)",
               "items": "Ring"
             }
           ]
@@ -172,12 +172,12 @@
           "id": "a1-13",
           "area": "g1_9",
           "kind": "boss",
-          "title": "Derrote Asinia e pegue a primeira chave",
+          "title": "Derrote Asinia e fique com a primeira chave",
           "target": "g1_7",
           "optionals": [
             {
-              "text": "Tesouro do túmulo",
-              "en": "Tomb treasure",
+              "text": "Tesouro na tumba",
+              "en": "Treasure in the tomb",
               "items": "Uncut Support Gem"
             }
           ]
@@ -193,12 +193,12 @@
           "id": "a1-15",
           "area": "g1_8",
           "kind": "boss",
-          "title": "Derrote Draven e pegue a segunda chave",
+          "title": "Derrote Draven e fique com a segunda chave",
           "target": "g1_7",
           "optionals": [
             {
-              "text": "Riquezas esquecidas",
-              "en": "Forgotten Riches",
+              "text": "Tesouro esquecido",
+              "en": "Forgotten hoard",
               "items": "Uncut Support Gem"
             }
           ]
@@ -210,8 +210,8 @@
           "title": "Abra o portão e derrote Lachlann",
           "target": "g1_town",
           "notes": [
-            "Ele deixa um anel de recompensa.",
-            "Volte à cidade e fale com Una."
+            "Ao morrer, ele larga um anel como recompensa.",
+            "Depois, retorne à cidade e converse com a Una."
           ],
           "rewards": [
             {
@@ -224,22 +224,22 @@
           "id": "a1-17",
           "area": "g1_town",
           "kind": "quest",
-          "title": "Fale com Una e vá para Hunting Grounds",
+          "title": "Converse com a Una e parta para Hunting Grounds",
           "target": "g1_11"
         },
         {
           "id": "a1-18",
           "area": "g1_11",
           "kind": "boss",
-          "title": "Derrote The Crowbell e siga para Freythorn",
+          "title": "Derrote The Crowbell e continue até Freythorn",
           "target": "g1_12",
           "notes": [
-            "Ative o waypoint e anote a entrada de Ogham Farmlands."
+            "Libere o waypoint e repare na entrada de Ogham Farmlands."
           ],
           "optionals": [
             {
-              "text": "Ritual extra",
-              "en": "Extra ritual",
+              "text": "Ritual adicional",
+              "en": "Bonus ritual",
               "items": "Uncut Skill Gem"
             }
           ],
@@ -257,8 +257,8 @@
           "title": "Complete os rituais e derrote The King in the Mists",
           "target": "g1_13_1",
           "notes": [
-            "Cada ritual concluído aponta para o próximo.",
-            "Use o waypoint para Ogham Farmlands."
+            "Ao terminar um ritual, ele indica onde fica o seguinte.",
+            "Siga pelo waypoint até Ogham Farmlands."
           ],
           "rewards": [
             {
@@ -276,10 +276,10 @@
           "id": "a1-20",
           "area": "g1_13_1",
           "kind": "quest",
-          "title": "Encontre o alaúde de Una e siga para Ogham Village",
+          "title": "Ache o alaúde da Una e depois vá para Ogham Village",
           "target": "g1_13_2",
           "notes": [
-            "As estradas levam até a casa com o alaúde."
+            "Seguindo as estradas você chega na casa onde está o alaúde."
           ],
           "optionals": [
             {
@@ -303,24 +303,24 @@
           "title": "Derrote The Executioner",
           "target": "g1_14",
           "notes": [
-            "Pegue o waypoint da vila."
+            "Ative o waypoint do vilarejo."
           ]
         },
         {
           "id": "a1-22",
           "area": "g1_14",
           "kind": "travel",
-          "title": "Atravesse as muralhas até Ogham Manor",
+          "title": "Atravesse as muralhas e siga até Ogham Manor",
           "target": "g1_15"
         },
         {
           "id": "a1-23",
           "area": "g1_15",
           "kind": "boss",
-          "title": "Derrote Candlemass e o Count Geonor",
+          "title": "Derrote Candlemass e depois o Count Geonor",
           "target": "g2_1",
           "notes": [
-            "Fim do Ato 1. Fale com os NPCs e embarque para o Ato 2."
+            "Ato 1 concluído. Converse com os NPCs e embarque rumo ao Ato 2."
           ],
           "rewards": [
             {
@@ -343,7 +343,7 @@
           "id": "a2-01",
           "area": "g2_1",
           "kind": "boss",
-          "title": "Atravesse Vastiri Outskirts e derrote Rathbreaker",
+          "title": "Atravesse Vastiri Outskirts e elimine Rathbreaker",
           "target": "g2_town",
           "optionals": [
             {
@@ -357,10 +357,10 @@
           "id": "a2-02",
           "area": "g2_town",
           "kind": "quest",
-          "title": "Fale com Zarka e siga para Mawdun Quarry",
+          "title": "Converse com Zarka e parta para Mawdun Quarry",
           "target": "g2_10_1",
           "notes": [
-            "Use o mapa da caravana para viajar."
+            "A viagem é feita pelo mapa da caravana."
           ],
           "rewards": [
             {
@@ -374,7 +374,7 @@
           "id": "a2-03",
           "area": "g2_10_1",
           "kind": "travel",
-          "title": "Atravesse a pedreira até Mawdun Mine",
+          "title": "Atravesse a pedreira e siga até Mawdun Mine",
           "target": "g2_10_2"
         },
         {
@@ -398,7 +398,7 @@
           "title": "Derrote Balbala, the Traitor",
           "target": "g2_town",
           "notes": [
-            "Pegue o waypoint ao final."
+            "No fim da área, ative o waypoint."
           ]
         },
         {
@@ -412,7 +412,7 @@
           "id": "a2-08",
           "area": "g2_3",
           "kind": "boss",
-          "title": "Atravesse Halani Gates e enfrente Jamanra",
+          "title": "Atravesse Halani Gates e lute contra Jamanra",
           "target": "g2_town"
         },
         {
@@ -440,14 +440,14 @@
           "id": "a2-11",
           "area": "g2_4_2",
           "kind": "travel",
-          "title": "Atravesse Lost City até Buried Shrines",
+          "title": "Atravesse Lost City e siga até Buried Shrines",
           "target": "g2_4_3"
         },
         {
           "id": "a2-12",
           "area": "g2_4_3",
           "kind": "boss",
-          "title": "Derrote Azarian e pegue a Essence of Water",
+          "title": "Derrote Azarian e recolha a Essence of Water",
           "target": "g2_town"
         },
         {
@@ -475,7 +475,7 @@
           "id": "a2-15",
           "area": "g2_5_2",
           "kind": "boss",
-          "title": "Derrote Iktab e Ekbab e pegue o relicário",
+          "title": "Derrote Iktab e Ekbab e fique com o relicário",
           "target": "g2_town"
         },
         {
@@ -496,12 +496,12 @@
           "id": "a2-17",
           "area": "g2_6",
           "kind": "travel",
-          "title": "Ative o relicário e entre na Titan Grotto",
+          "title": "Acione o relicário e entre na Titan Grotto",
           "target": "g2_7",
           "optionals": [
             {
-              "text": "Túmulo",
-              "en": "Tomb",
+              "text": "Tumba",
+              "en": "Grave",
               "items": "Uncut Spirit Gem"
             }
           ]
@@ -536,7 +536,7 @@
           "id": "a2-20",
           "area": "g2_8",
           "kind": "quest",
-          "title": "Encontre a carta final e siga o Path of Mourning",
+          "title": "Ache a última carta e percorra o Path of Mourning",
           "target": "g2_9_1"
         },
         {
@@ -557,7 +557,7 @@
           "id": "a2-23",
           "area": "g2_town",
           "kind": "travel",
-          "title": "Prepare-se e vá para The Dreadnought",
+          "title": "Faça os preparativos e parta para The Dreadnought",
           "target": "g2_12"
         },
         {
@@ -567,7 +567,7 @@
           "title": "Derrote Jamanra, the Abomination",
           "target": "g3_1",
           "notes": [
-            "Fim do Ato 2."
+            "Ato 2 concluído."
           ]
         }
       ]
@@ -588,8 +588,8 @@
               "items": "Uncut Skill Gem"
             },
             {
-              "text": "Árvore do pântano",
-              "en": "Marsh tree",
+              "text": "Árvore no meio do pântano",
+              "en": "Tree in the marsh",
               "items": "Ring"
             }
           ]
@@ -598,7 +598,7 @@
           "id": "a3-02",
           "area": "g3_town",
           "kind": "quest",
-          "title": "Fale com Alva e siga para Jungle Ruins",
+          "title": "Converse com a Alva e parta para Jungle Ruins",
           "target": "g3_3"
         },
         {
@@ -609,12 +609,12 @@
           "target": "g3_2_1",
           "optionals": [
             {
-              "text": "Venom Crypts: entregue o veneno",
+              "text": "Venom Crypts: entrega do veneno",
               "reward": {
                 "quest": "The Slithering Dead",
                 "items": "Venom Draught of Stone, Artificer's Orb"
               },
-              "en": "Venom Crypts: hand in the venom",
+              "en": "Venom Crypts: turn in the venom",
               "area": "g3_4"
             }
           ],
@@ -630,10 +630,10 @@
           "id": "a3-05",
           "area": "g3_2_1",
           "kind": "travel",
-          "title": "Atravesse Infested Barrens até Chimeral Wetlands",
+          "title": "Atravesse Infested Barrens e siga até Chimeral Wetlands",
           "target": "g3_5",
           "notes": [
-            "Anote a entrada de Jiquani's Machinarium."
+            "Repare onde fica a entrada de Jiquani's Machinarium."
           ]
         },
         {
@@ -647,7 +647,7 @@
           "id": "a3-07",
           "area": "g3_6_1",
           "kind": "boss",
-          "title": "Derrote Blackjaw e pegue os Small Soul Cores",
+          "title": "Derrote Blackjaw e recolha os Small Soul Cores",
           "target": "g3_6_2",
           "rewards": [
             {
@@ -661,7 +661,7 @@
           "id": "a3-08",
           "area": "g3_6_2",
           "kind": "boss",
-          "title": "Derrote Zicoatl e pegue o medalhão",
+          "title": "Derrote Zicoatl e fique com o medalhão",
           "target": "g3_town"
         },
         {
@@ -675,7 +675,7 @@
           "id": "a3-12",
           "area": "g3_2_2",
           "kind": "quest",
-          "title": "Abra as comportas e siga para Drowned City",
+          "title": "Destrave as comportas e siga até Drowned City",
           "target": "g3_8",
           "optionals": [
             {
@@ -694,7 +694,7 @@
           "id": "a3-13",
           "area": "g3_8",
           "kind": "travel",
-          "title": "Encontre a entrada de Apex of Filth",
+          "title": "Procure a entrada de Apex of Filth",
           "target": "g3_11",
           "optionals": [
             {
@@ -733,12 +733,12 @@
           "target": "g3_16",
           "optionals": [
             {
-              "text": "Tesouros de Utzaal (missão opcional)",
+              "text": "Tesouros de Utzaal (missão extra)",
               "reward": {
                 "quest": "Treasures of Utzaal",
                 "items": "1000 Gold, Uncut Skill Gem Level 11, Artificer's Orb"
               },
-              "en": "Treasures of Utzaal (optional quest)"
+              "en": "Treasures of Utzaal (side quest)"
             }
           ]
         },
@@ -746,7 +746,7 @@
           "id": "a3-18",
           "area": "g3_16",
           "kind": "travel",
-          "title": "Atravesse Aggorat até Black Chambers",
+          "title": "Atravesse Aggorat e siga até Black Chambers",
           "target": "g3_17"
         },
         {
@@ -756,7 +756,7 @@
           "title": "Derrote Doryani",
           "target": "g4_town",
           "notes": [
-            "Fim do Ato 3."
+            "Ato 3 concluído."
           ],
           "rewards": [
             {
@@ -774,7 +774,7 @@
           "id": "a4-01",
           "area": "g4_town",
           "kind": "quest",
-          "title": "Explore Kingsmarch e pegue o barco para Isle of Kin",
+          "title": "Conheça Kingsmarch e embarque para Isle of Kin",
           "target": "g4_1_1",
           "rewards": [
             {
@@ -787,7 +787,7 @@
           "id": "a4-02",
           "area": "g4_1_1",
           "kind": "travel",
-          "title": "Atravesse Isle of Kin até Volcanic Warrens",
+          "title": "Atravesse Isle of Kin e siga até Volcanic Warrens",
           "target": "g4_1_2"
         },
         {
@@ -808,7 +808,7 @@
           "id": "a4-05",
           "area": "g4_2_1",
           "kind": "travel",
-          "title": "Atravesse Kedge Bay até Journey's End",
+          "title": "Atravesse Kedge Bay e siga até Journey's End",
           "target": "g4_2_2"
         },
         {
@@ -847,12 +847,12 @@
           "target": "g4_town",
           "optionals": [
             {
-              "text": "Missão de Whakapanu Island",
+              "text": "Missão extra em Whakapanu Island",
               "reward": {
                 "quest": "Whakapanu Island",
                 "items": "Uncut Skill Gem Level 12"
               },
-              "en": "Whakapanu Island quest"
+              "en": "Side quest on Whakapanu Island"
             }
           ]
         },
@@ -878,12 +878,12 @@
           "target": "g4_town",
           "optionals": [
             {
-              "text": "Missão da Abandoned Prison",
+              "text": "Missão extra na Abandoned Prison",
               "reward": {
                 "quest": "Abandoned Prison",
                 "items": "Amber Amulet, Uncut Skill Gem Level 12"
               },
-              "en": "Abandoned Prison quest"
+              "en": "Side quest in the Abandoned Prison"
             }
           ]
         },
@@ -939,21 +939,21 @@
           "id": "a4-19",
           "area": "g4_8b",
           "kind": "travel",
-          "title": "Atravesse Arastas até The Excavation",
+          "title": "Atravesse Arastas e siga até The Excavation",
           "target": "g4_10"
         },
         {
           "id": "a4-20",
           "area": "g4_10",
           "kind": "travel",
-          "title": "Atravesse a escavação até Ngakanu",
+          "title": "Atravesse a escavação e siga até Ngakanu",
           "target": "g4_11_1b"
         },
         {
           "id": "a4-21",
           "area": "g4_11_1b",
           "kind": "travel",
-          "title": "Atravesse Ngakanu até Heart of the Tribe",
+          "title": "Atravesse Ngakanu e siga até Heart of the Tribe",
           "target": "g4_11_2"
         },
         {
@@ -962,7 +962,7 @@
           "kind": "boss",
           "title": "Conclua Heart of the Tribe",
           "notes": [
-            "Fim do Ato 4. Volte a Kingsmarch e siga para Oriath Harbour: lá começa o Ato 5."
+            "Ato 4 concluído. Retorne a Kingsmarch e vá para Oriath Harbour, onde o Ato 5 começa."
           ],
           "rewards": [
             {
@@ -1002,7 +1002,7 @@
           "id": "a5-03",
           "area": "g5_2",
           "kind": "travel",
-          "title": "Atravesse Slums of Theopolis até The Cisterns",
+          "title": "Atravesse Slums of Theopolis e siga até The Cisterns",
           "target": "g5_3_1",
           "notes": [
             "Chefe da área: Ursea, Matron of the Slumborn."
@@ -1094,7 +1094,7 @@
           "id": "a5-10",
           "area": "g5_9",
           "kind": "travel",
-          "title": "Atravesse Gardens of Cecilia até Fallen Estates",
+          "title": "Atravesse Gardens of Cecilia e siga até Fallen Estates",
           "target": "g5_10"
         },
         {
@@ -1242,7 +1242,7 @@
           "id": "a6-07",
           "area": "g6_6_1",
           "kind": "travel",
-          "title": "Atravesse Domain of the Beast até Nexus of Nightmare",
+          "title": "Atravesse Domain of the Beast e siga até Nexus of Nightmare",
           "target": "g6_6_2"
         },
         {
