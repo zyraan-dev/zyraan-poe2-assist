@@ -347,6 +347,6 @@ Ele também não tem login próprio, não mostra anúncios e não coleta os seus
 
 ## Licença
 
-MIT. Veja [LICENSE](LICENSE) e [NOTICE.md](NOTICE.md).
+Todos os direitos reservados: o app é gratuito para uso pessoal (inclusive em vídeos e lives), mas o código não pode ser copiado nem reaproveitado em outro programa. As versões publicadas antes disso continuam MIT. Veja [LICENSE](LICENSE) e, para as partes de terceiros, [NOTICE.md](NOTICE.md).
 
 Path of Exile é marca registrada da Grinding Gear Games. Este projeto não é afiliado, endossado nem patrocinado pela Grinding Gear Games.

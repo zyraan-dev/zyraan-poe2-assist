@@ -2,6 +2,115 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 11 (19 de dezembro de 2026)
+
+Primeira versão pública desde a beta 8: traz tudo da beta 9 e da beta 10 (abaixo), mais um app escrito por dentro do zero, a licença nova e várias correções.
+
+- **Licença nova:** a partir desta versão o Zyraan PoE2 Assist é **gratuito para uso pessoal** (inclusive em vídeos e lives), mas **todos os direitos são reservados**: o código, as telas e os dados não podem ser copiados nem reaproveitados em outro programa. As versões até a beta 8 continuam com a licença MIT com que saíram. Detalhes em [LICENSE](LICENSE); os projetos de terceiros que o app usa estão em [NOTICE.md](NOTICE.md).
+- **App reescrito por dentro:** todo o código foi escrito de novo, com o mesmo funcionamento. Testado tela por tela contra a versão anterior: mesmo conteúdo, mesmos preços, sem erros.
+- **Visual:** ícones novos desenhados para o app (os ícones do jogo continuam os mesmos) e paisagens novas nos cartões da campanha.
+- **Textos:** os textos das telas e do guia da campanha foram reescritos, com o mesmo sentido. Alguns rótulos mudaram de nome (ex.: **Ajustes** no lugar de Configurações, **Lembretes** no lugar de Alarmes). As buscas prontas do regex ganharam nomes novos (**Botas rápidas**, **Mais vida**…); as que você já tem salvas são renomeadas sozinhas, sem perder nada.
+- **Nomes do jogo em português:** a tabela de tradução agora sai direto das listas oficiais do trade, com bases antigas (Manto Dourado, Placas Douradas, Punhos de Pedra…) incluídas.
+- **Correções:**
+  - **Filtro de loot:** uma linha com um espaço especial (comum ao colar texto da internet) travava o app inteiro.
+  - **Macros de chat:** o que você tinha copiado volta para a área de transferência depois da mensagem.
+  - **Price check:** a cópia do item não fica mais travada depois de um erro; os requisitos na prévia do anúncio aparecem em português (Nível, For, Des, Int); a marca de anúncio vendido aparece em vermelho; com o site de trade fora do ar aparece "Sem conexão", não um erro técnico.
+  - **Procurar upgrade:** não falha mais com amuleto ungido quando o anúncio não tem a mesma unção; o link "anúncio exato" não mistura mais dados de outro anúncio.
+  - **Regex:** a busca pronta **Níveis de feitiço** em português caiu de 337 para 99 caracteres (o jogo aceita só 250 e cortava); as cópias salvas são atualizadas sozinhas. Armadilhas agora marcam opções no construtor de vendedor, e os ícones do F6 e dos favoritos ficaram iguais.
+  - **Bancada de craft:** o nome do item aparece na cor da raridade (antes ficava sempre cinza).
+  - **Campanha:** o cronômetro inicia mesmo com o arquivo salvo danificado e não perde tempo se o relógio do PC voltar; pausar uma run terminada não faz mais nada; a busca de recompensas acha a recompensa certa.
+  - **Economia, Guias, Coleção, Diário de trocas e Unções:** dados salvos danificados não quebram mais a tela; o botão de atualizar preços não fica travado depois de um erro; a coleção não mostra mais "NaN".
+  - **Perfis de mapa** com nome vazio não dão mais erro ao apagar; **OBS**, janelas que reabrem rápido e o redimensionar dos overlays ficaram mais firmes.
+
+## 0.2.0 beta 10 (18 de dezembro de 2026)
+
+Versão de qualidade: a Minha build passa a apontar o que está errado na sua build e onde corrigir, o Onde gastar monta um plano de compras para um orçamento total, e várias contas de preço, lote e farm ficaram mais honestas. Também mais proteção no app.
+
+- **Minha build › Prioridades de ajuste (novo):** o Path of Building lê a build carregada e lista os problemas do mais grave ao menos grave, cada um com o número atual, o alvo e se é medida do PoB ou referência do Assist:
+  - resistências abaixo do máximo, caos negativo, atributo faltando para um item ou gema, Espírito/mana/vida reservados além do total, custo que a build não consegue pagar, mana ou vida que acabam em uso contínuo e chance de acerto baixa (só para ataques);
+  - uma linha diz o que foi analisado e o que não foi (e por quê): "sem problema" nunca quer dizer "não olhado".
+- **Buscar solução (novo):** em cada falta de resistência ou atributo, o PoB calcula quanto um item novo precisa trazer em cada peça (já contando o que a peça atual dá) e mostra as mais fáceis. **Buscar** abre a busca de upgrades nessa peça pedindo exatamente esse mínimo; cada anúncio diz se **Resolve** ou é **Parcial**.
+  - **Dividir entre duas peças:** quando a falta é grande, a sugestão de fechar metade em cada uma (ex.: Anel 1 trazendo 26% e Anel 2 trazendo 26%), com um botão para cada parte.
+  - **Ou com passivas:** as passivas que trazem aquela resistência ou atributo, quantos pontos custam e se fecham a falta, sem comprar nada.
+- **Sem comprar nada (novo):** dois botões no fim das Prioridades, calculados no PoB por cima da build (nada muda nela):
+  - **Passivas que mais rendem:** os caminhos da árvore (até 8 pontos) que mais melhoram a build por ponto, com DPS e EHP;
+  - **Quanto cada suporte soma:** cada gema de suporte da habilidade principal desligada e religada, com quanto do DPS ela soma.
+- **Onde gastar com orçamento total (novo):** escolha **Total** e diga quanto quer gastar ao todo. O Assist monta um **plano de compras** que cabe no valor, testado no PoB com as peças juntas (não soma ganhos de cada uma), com a ordem de compra, o gasto, a sobra e o resultado de tudo junto. Compras que só valem em par (um anel forte que tira resistência + botas que repõem) aparecem marcadas **junto**. Usa só os anúncios que você já pesquisou: nenhuma busca nova no trade.
+- **Busca de upgrades mais confiável:**
+  - o item é avaliado **como vendido**; o cenário "com as suas runas" aparece à parte, avisando que elas não estão no preço;
+  - o que o PoB não calculou aparece como "?", nunca como 0; item sem preço não entra no "ganho por Divine";
+  - nada que deixe atributo faltando ou Espírito/mana/vida negativos é recomendado;
+  - a lista mostra o que a busca mudou sozinha (sem login, menos modificadores…) e "Ver os anúncios desta busca" abre exatamente a busca que rodou;
+  - com o limite do site, não dispara mais uma segunda busca.
+- **Preço em massa:** item sem preço (nenhum parecido à venda, nada no poe.ninja) vai para **Revisar à mão**, não mais para "Não vale". Único que o poe.ninja não tem na mesma base aparece com confiança baixa e o aviso.
+- **Price check de único:** a busca por rolls **Altos** não pega mais o pior roll em faixas curtas (ex.: 2–3 pede 3), e a nota do seu item usa as mesmas faixas da busca. "Outra base" quando o preço do poe.ninja é de outra base.
+- **Farm:** o lucro "sem o item mais caro" só desconta o item se ele foi vendido (a sessão pergunta); o resumo avisa quando junta ligas, patches ou montagens diferentes; trocar a moeda sem cotação não transforma mais 10 ex em 10 div.
+- **Conselheiro de craft pausado:** sai do menu e do Caps Lock enquanto é revisado. A bancada de craft continua normal; nada salvo foi apagado.
+- **Relatar problema:** o relato não vai mais direto para o Discord. Ele é copiado, o Discord abre para você colar e uma cópia fica salva na pasta do app. O registro técnico vem desmarcado e passa por uma limpeza maior (contas, e-mails, endereços, pastas).
+- **Segurança:**
+  - só as telas do próprio app conversam com o programa;
+  - links para sites fora da lista conhecida (jogo, trade, poe.ninja, poe2db, YouTube, Twitch, GitHub…) perguntam antes de abrir;
+  - o atualizador só roda o instalador das releases do Assist no GitHub, com tamanho e SHA-256 conferidos;
+  - os dados do jogo baixados são conferidos no formato, e a versão anterior fica guardada como reserva;
+  - a área de transferência só é lida logo depois de um atalho do app.
+- **Telas que aproveitam a janela:**
+  - em tela cheia, as telas usam toda a largura (antes sobrava uma faixa vazia à direita);
+  - a **Minha build** não tem mais caixinhas rolando dentro de cada cartão: a página rola inteira, o inventário fica à vista enquanto você desce e, em tela larga, a Visão geral vira três colunas (itens | prioridades, builds e evolução | habilidades); em janela estreita, uma coluna só;
+  - a **Campanha** ocupa a altura da janela (a lista do ato mostra mais etapas) e a **Bancada de craft** não espreme as listas numa janela baixa;
+  - **divisórias arrastáveis** entre as colunas da Visão geral, Procurar upgrade, Onde gastar, Testar item, Bancada de craft e Campanha: arraste para deixar cada bloco do tamanho que quiser; fica salvo, e dois cliques na divisória voltam ao padrão.
+- **Correções:** preços do Craft na liga escolhida (não sempre a sugerida); idioma inválido nas configurações não mostra mais textos crus no menu.
+
+## 0.2.0 beta 9 (17 de dezembro de 2026)
+
+Farm, price check em massa, conselheiro de craft, preço de itens únicos pelos rolls, itens únicos na Economia e a busca de upgrades sem perder resistência nem atributo.
+
+- **Farm (novo):** 24 estratégias de farm da 1.0, do básico ao especializado (Abismo, Expedição, Fenda, Ritual, Delírio, Templo, chefes, provas e mais), cada uma com a arte do jogo do que ela rende:
+  - filtros por nível, mecânica, capital inicial, tipo de loot e força da build, busca em português ou inglês, e "Somente verificadas";
+  - em cada estratégia: pré-requisitos, setup do mapa, tábuas por variante, Atlas (nós, escolhas e o mestre Doryani, Hilda ou Jado), passo a passo para marcar, loot e venda, erros comuns e as fontes com data;
+  - **Copiar regex** de Waystones e de tábuas no idioma do jogo, montado pelo próprio app (e pode já excluir os seus mods perigosos);
+  - cada estratégia mostra o patch, a data da última revisão e se está funcionando; as estratégias são atualizadas pela pasta de dados, sem precisar de versão nova.
+  - **Custo e lucro:** a calculadora de custo por mapa (Waystone, tábuas divididas pelos usos, entrada e outros) em exalted, chaos ou divine, com a cotação do poe.ninja, e o registro das suas sessões, com lucro por mapa, por hora e sem o item mais caro. Fica guardado só no seu computador.
+- **Price check em massa (novo):** ligue a coleta com **Ctrl+Shift+C**, dê Ctrl+C nos itens do baú (nenhuma janela abre enquanto coleta; um selo no topo do jogo conta os itens) e rode o price check de todos de uma vez, na tela **Preço em massa**:
+  - cada item é lido como no price check normal; únicos e moedas usam o poe.ninja, e raros, mágicos, tábuas e waystones fazem uma busca no site cada, numa fila que respeita o limite do site;
+  - **Pausar**, **Cancelar** e **Continuar os que faltam**, com o tempo restante, e os resultados aparecendo conforme chegam;
+  - três grupos: **Vale vender** (preço, anúncios e confiança), **Não vale** (com o motivo) e **Possível craft** (tiers altos e espaço livre), com **Ver estratégias** que abre o conselheiro;
+  - as listas ficam salvas, com nome, e o mínimo para valer vender fica em **Configurações › Preço** (padrão 5 ex).
+- **Conselheiro de craft (novo):** cole um item, ou use a aba **Craft** da janela do Caps Lock, e veja como craftar:
+  - diagnóstico com o tier de cada modificador, prefixos e sufixos livres e o que está fraturado ou profanado;
+  - três objetivos: **Eu escolho** (marque os modificadores que quer), **Para a build** (pelo ganho na sua build do Path of Building) e **Para venda**;
+  - estratégias em **Barato**, **Médio** e **Avançado**, cada uma com os passos, os materiais com o preço de hoje, a chance de dar certo (simulada com os pesos do PoE2DB) e o custo médio e em 9 de 10 casos;
+  - **Vender como está** quando craftar não compensa, e **Testar na bancada**, que abre o item na bancada com o primeiro material na mão.
+- **Price check de item único (novo):**
+  - **nota dos rolls:** um selo como "Rolls: 53% · médios" mostra onde cada modificador do seu item caiu dentro da faixa dele;
+  - **média do mercado:** o preço do poe.ninja para aquele único (e aquela base) e quantos anúncios ele tem. Sempre aparece um número, mesmo quando a busca não acha nada;
+  - **Buscar com rolls:** botões **Como o meu**, **Mínimos**, **Médios** e **Máximos** refazem a busca pedindo os modificadores a partir do começo, do meio ou do alto da faixa;
+  - **Estimar por rolls:** três buscas no trade mostram o preço de rolls baixos, médios e altos e marcam em qual faixa o seu item está. Corrupção, runas e o que vem delas não entram nessa conta, para um item corrompido não procurar só ele mesmo;
+  - quando ninguém vende um igual ao seu, uma dica sugere **Mínimos** ou a estimativa.
+- **Economia › Itens únicos (novo):** armas, armaduras, acessórios, frascos, patuás, joias e tábuas únicas, com preço em divine e exalted, gráfico e variação da semana, número de anúncios e a base (o mesmo único em duas bases aparece com os dois preços). Com poucos anúncios o preço vem marcado como referência. No detalhe: nível, base e os modificadores em português com a faixa de cada um. A busca da Economia também procura nos únicos.
+- **Minha build › Manter resistências e atributos (novo, ligado por padrão):**
+  - a busca de upgrades pede ao site o mínimo de resistência e de atributo que o item novo precisa ter para nada baixar, **contando o que você tem acima do limite** (com 100% de fogo e limite de 75%, o espaço pode perder até 25 sem mudar nada no jogo);
+  - em armaduras e armas, só vêm bases cujo **requisito de Força, Destreza e Inteligência** a sua build alcança;
+  - cada item mostra as resistências antes → depois e os atributos que faltariam; os que baixam algo ganham um ⚠ e vão para o fim da lista;
+  - o mesmo quadro ⚠ aparece na janela do Caps Lock e em **Testar item** quando o item baixa uma resistência ou deixa faltar atributo;
+  - a caixa **Manter resistências** fica no Procurar upgrade e no Onde gastar, e em **Configurações › Preço** (com a opção de contar a resistência a caos, desligada por padrão). Quando o mínimo deixa poucos anúncios, um aviso sugere desmarcar.
+- **Minha build › Dano da build (novo):** de onde vem o dano (acerto, sangramento, veneno, incêndio, dano contínuo, Impale) e os tipos do acerto. Em builds de sangramento ou veneno dá para a busca de upgrades valorizar só esse dano.
+- **Onde gastar:** um aviso mostra quando o "Geral" usa pesos diferentes do padrão, com o botão **Voltar ao padrão**; e o atributo que já faltava antes da troca aparece como "Já faltavam".
+- **Botas sempre com velocidade de movimento:** a busca de upgrade de botas pede velocidade de movimento. Dá para desligar em **Configurações › Preço**.
+- **Conjuntos de armas com nome do jogo:** a janela do Caps Lock e a Minha build mostram **Conjunto de armas 1 · Arma 1**, **Conjunto de armas 2 · Arma 1** e assim por diante, no lugar de "Arma 1 (troca)". O conjunto de armas 3 da 1.0 (Path of Building 0.26) também é reconhecido.
+- **Preços abaixo de 1 divine:** os anúncios mostram também o valor aproximado em exalted (ou chaos).
+- **Correções:**
+  - **Ctrl+D não perde mais a cópia do item** quando o Ctrl é solto rápido (antes o jogo recebia só Alt+C e não copiava);
+  - **escudos no price check:** Tower Shield, Targe e Crest Shield buscam cada um na sua categoria do site;
+  - **item azul no price check:** compara com itens mágicos da mesma base, com os modificadores dele marcados;
+  - **Waystone:** o tier volta a entrar na busca, e Waystone com 7 ou 8 modificadores compara com outras com pelo menos o mesmo número;
+  - **item não identificado da 1.0** ("Tier 2"): reconhecido, também em português, e comparado só com não identificados da mesma base e tier;
+  - **crítico em arma e "more Spell Damage"** buscam o modificador certo de cada tipo de arma;
+  - **Craft:** escudos da 1.0 (Tower Shields, Targes e Crest Shields) de volta ao simulador, e armas de armadilha com todos os modificadores novos;
+  - **monitor em pé ou tela pequena:** a janela não escapa mais para o outro monitor e cabe em telas a partir de 960×600;
+  - **Minha build:** a busca de patuá dá uma mensagem em português, o Onde gastar não volta mais vazio quando há anúncios, o veredito de arma do conjunto 2 usa o mesmo dano do cartão, e os espaços novos do Path of Building 0.26 (Anel 3, Braço, Perna, Moeda de Prospero) aparecem com nome em português;
+  - **1.0c:** os 10 mapas novos no Atlas e os nomes novos (Sanguar Resin, Thread e Oil) no jogo em inglês;
+  - imagens da Economia e do Craft voltaram a carregar depois da mudança do poe.ninja.
+
 ## 0.2.0 beta 8 (17 de dezembro de 2026)
 
 A tela **Minha build** ganhou um layout novo, mais compacto, e a busca de upgrades passou a dar os mesmos números do Path of Building.
