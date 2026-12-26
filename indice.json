@@ -1,0 +1,64 @@
+{
+ "fonte": "poe.ninja",
+ "at": 1798318692092,
+ "leagues": [
+  {
+   "name": "Conquerors of Wraeclast",
+   "slug": "conquerors-of-wraeclast",
+   "indexed": true,
+   "hardcore": false
+  },
+  {
+   "name": "HC Conquerors of Wraeclast",
+   "slug": "hc-conquerors-of-wraeclast",
+   "indexed": false,
+   "hardcore": true
+  },
+  {
+   "name": "Standard",
+   "slug": "standard",
+   "indexed": false,
+   "hardcore": false
+  },
+  {
+   "name": "Hardcore",
+   "slug": "hardcore",
+   "indexed": false,
+   "hardcore": true
+  },
+  {
+   "name": "Early Access",
+   "slug": "early-access",
+   "indexed": false,
+   "hardcore": false
+  },
+  {
+   "name": "HC Early Access",
+   "slug": "hc-early-access",
+   "indexed": false,
+   "hardcore": true
+  }
+ ],
+ "pages": [
+  "Currency",
+  "Fragments",
+  "Abyss",
+  "UncutGems",
+  "LineageSupportGems",
+  "Essences",
+  "SoulCores",
+  "Idols",
+  "Runes",
+  "Ritual",
+  "Expedition",
+  "Delirium",
+  "Breach",
+  "UniqueWeapons",
+  "UniqueArmours",
+  "UniqueAccessories",
+  "UniqueFlasks",
+  "UniqueCharms",
+  "UniqueJewels",
+  "UniqueTablets"
+ ]
+}
