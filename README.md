@@ -19,12 +19,12 @@ O **Zyraan PoE2 Assist** é o programa do canal [Zyraan](https://www.youtube.com
 - [Atalhos no jogo](#atalhos-no-jogo)
 - [Por cima do jogo](#por-cima-do-jogo): preço do item, janela do item, campanha
 - [As telas do programa](#as-telas-do-programa)
-  - [Jogar](#jogar): início, campanha, filtro de loot, buscas (regex)
-  - [Minha build](#minha-build): o seu personagem, upgrades no trade, unções
-  - [Craft e mercado](#craft-e-mercado): bancada de craft, preços
-  - [Aprender](#aprender): guias e builds
-  - [Atalhos no jogo (macros e alarmes)](#macros-e-alarmes)
-  - [Configurações](#configurações)
+  - [Jogar](#jogar): campanha, farm, filtro de loot, buscas (regex), macros e alarmes
+  - [Build](#build): o seu personagem, upgrades no trade, onde gastar
+  - [Craft](#craft): bancada de craft, unções
+  - [Mercado](#mercado): preços, preço em massa
+  - [Guias](#guias)
+  - [Ajustes](#ajustes)
 - [Problemas comuns](#problemas-comuns)
 - [É seguro?](#é-seguro)
 - [Novidades e ajuda](#novidades-e-ajuda)
@@ -41,7 +41,7 @@ Se preferir não instalar, baixe o **`portatil.exe`**: é só abrir.
 
 > **O Windows mostrou um aviso azul?** Ele aparece porque o programa ainda não tem assinatura digital, que é paga. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 
-> **Versão beta:** a 0.2.0 é uma versão de teste, com muita coisa nova. Ela pode ter bugs; se achar algum, use **Relatar problema**, no menu do programa.
+> **Versão beta:** o programa ainda está em teste, a caminho da 1.0. Ela pode ter bugs; se achar algum, use **Relatar problema**, no menu do programa.
 
 **Para atualizar:** quando sair uma versão nova, aparece um botão dourado no topo do programa. Você clica e ele se atualiza sozinho. Os dados do jogo (campanha, craft, guias) também se atualizam sozinhos, sem precisar baixar o programa de novo.
 
@@ -55,13 +55,17 @@ Se preferir não instalar, baixe o **`portatil.exe`**: é só abrir.
 
 ## Primeiros passos
 
-1. **Idioma do jogo.** Na primeira vez, o programa pergunta se você joga em português ou inglês. Isso vale para o item copiado, os nomes e as buscas. Trocou? Use o botão **Jogo: PT/EN** na barra de cima.
-2. **Abra o jogo.** O programa lê o registro de texto do jogo (`Client.txt`) e sabe em que área você está. Se aparecer *"Registro do jogo não encontrado"* na barra de cima, escolha o arquivo em **Configurações › Integração**.
+Na primeira vez, o programa abre os **Primeiros passos**: 7 telas curtas que deixam tudo pronto. Dá para pular e voltar depois, em **Ajustes › Diagnóstico**. O que elas fazem:
+
+<img src="imagens/primeiros-passos.webp" alt="Primeiros passos: escolher como o HUD aparece no jogo" width="100%">
+
+1. **Idioma do jogo.** Precisa ser o mesmo do seu Path of Exile 2. Vale para o item copiado, os nomes e as buscas. Trocou? Use o botão **Jogo: PT/EN** na barra de cima.
+2. **Abra o jogo.** O programa lê o registro de texto do jogo (`Client.txt`) e sabe em que área você está. Se aparecer *"Registro do jogo não encontrado"* na barra de cima, escolha o arquivo em **Ajustes › Integração com o jogo**.
 3. **Instale o filtro de loot** em **Filtro de loot › Instalar** e escolha o filtro no jogo (**Opções › Jogo › Filtro de itens**).
 4. **Escolha a sua build** em **Minha build**, se você usa o Path of Building 2.
 5. **Aprenda os atalhos** da tabela abaixo. O principal é <kbd>Ctrl</kbd> + <kbd>D</kbd> em cima de um item para ver o preço.
 
-Perdido? Aperte <kbd>Ctrl</kbd> + <kbd>K</kbd> no programa para achar qualquer tela ou função, ou abra **Ajuda** no menu: lá tem o passo a passo de cada tela, com imagens.
+Perdido? Aperte <kbd>Ctrl</kbd> + <kbd>K</kbd> no programa para achar qualquer tela ou função, ou clique em **Como usar**, no alto: lá tem o passo a passo de cada tela, com imagens.
 
 <img src="imagens/tela-inicio.webp" alt="Tela inicial do programa com o menu à esquerda" width="100%">
 
@@ -77,7 +81,7 @@ Perdido? Aperte <kbd>Ctrl</kbd> + <kbd>K</kbd> no programa para achar qualquer t
 | <kbd>F5</kbd> | Vai para o esconderijo |
 | <kbd>F7</kbd> | Abre o programa por cima do jogo; <kbd>F7</kbd> de novo volta ao jogo (segurar <kbd>Esc</kbd> também abre) |
 
-Todos podem ser trocados em **Configurações › Atalhos**. Os atalhos só funcionam com o Path of Exile 2 aberto e em foco; fora do jogo, as teclas continuam normais.
+Todos podem ser trocados em **Ajustes › Teclas**. Os atalhos só funcionam com o Path of Exile 2 aberto e em foco; fora do jogo, as teclas continuam normais.
 
 ## Por cima do jogo
 
@@ -125,19 +129,19 @@ Uma janela pequena mostra o objetivo, as recompensas, o próximo destino, o nív
 <img src="imagens/no-jogo.webp" alt="Janela da campanha aberta durante uma luta no Ato 1" width="100%">
 
 - Arraste pelo pontinho para mudar de lugar; as setas passam os passos.
-- Três visuais: **Completo**, **Compacto** e **Faixa**. Escolha em **Campanha › Configurações › Visual do HUD**.
+- Quatro visuais: **Faixa** (uma linha só), **Compacto**, **Completo** e **Painel lateral**, que junta campanha, build, preços e buscas. Escolha em **Campanha › Ajustes** ou nos botões da própria janela.
 
 <img src="imagens/tela-hud.webp" alt="Os três visuais do HUD: completo, compacto e faixa" width="100%">
 
 ### Termos sublinhados
 
-Palavras do jogo como *vida efetiva*, *escudo de energia* ou *resistência* aparecem sublinhadas no programa. Passe o mouse para ver o que significam. Dá para desligar em **Configurações › Aparência**.
+Palavras do jogo como *vida efetiva*, *escudo de energia* ou *resistência* aparecem sublinhadas no programa. Passe o mouse para ver o que significam. Dá para desligar em **Ajustes › Aparência e idioma**.
 
 <img src="imagens/tela-terms.webp" alt="Explicação de um termo ao passar o mouse" width="480">
 
 ## As telas do programa
 
-O menu da esquerda segue o momento do jogo. Estas são todas as telas, na ordem do menu.
+O menu da esquerda tem poucas portas: **Início**, **Jogar**, **Build**, **Craft**, **Mercado** e **Guias**. As ferramentas de cada uma ficam em abas no alto da tela. Não sabe onde está? Aperte <kbd>Ctrl</kbd> + <kbd>K</kbd> e escreva o que quer fazer.
 
 ### Jogar
 
@@ -150,13 +154,17 @@ O caminho completo de cada ato, com o objetivo, os **bônus permanentes** e as r
 
 <img src="imagens/campanha.webp" alt="Guia da campanha no Ato 1" width="100%">
 
+#### Farm
+
+Estratégias de farm por nível de investimento: o que montar no mapa, nas tábuas e no Atlas, com a busca (regex) pronta para colar no jogo. Dá para anotar as suas sessões e ver o lucro de cada uma. A própria tela diz o que já foi testado no jogo e o que ainda é só pesquisa.
+
 #### Filtro de loot
 
 Instala o filtro do [NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) na pasta certa do jogo e mantém ele atualizado.
 
 1. Clique em **Instalar** e escolha o nível: **Soft** é o mais aberto; quanto mais estrito, menos itens no chão.
 2. No jogo: **Opções › Jogo › Filtro de itens**, escolha o filtro e clique em recarregar.
-3. Na aba **Aparência**, escolha um grupo de itens e mude a **cor**, o **tamanho**, o **feixe de luz** e o **som**. Dá para ouvir o som antes e usar um som seu. Clique em **▾ N itens** para ver quais itens fazem parte do grupo e depois em **Aplicar no jogo**.
+3. Na aba **Aparência dos itens**, escolha um grupo de itens e mude a **cor**, o **tamanho**, o **feixe de luz** e o **som**. Dá para ouvir o som antes e usar um som seu. Clique em **▾ N itens** para ver quais itens fazem parte do grupo e depois em **Aplicar no jogo**.
 
 <img src="imagens/filtro.webp" alt="Aparência do filtro de loot" width="100%">
 
@@ -171,9 +179,22 @@ Buscas prontas para o baú e para o vendedor: o jogo acende só os itens que ser
 
 <img src="imagens/tela-regex.webp" alt="Tela de buscas com regex" width="100%">
 
-### Minha build
+#### Macros de chat
 
-#### Path of Building
+1. Crie comandos (como `/hideout` ou uma mensagem pronta) e escolha um ícone.
+2. No jogo, aperte <kbd>F3</kbd>: o menu abre perto do mouse. Aperte o número da macro.
+3. Escreva **@last** numa macro para responder a quem te sussurrou por último.
+4. <kbd>F5</kbd> vai direto para o esconderijo.
+
+<img src="imagens/tela-macros.webp" alt="Tela de macros de chat" width="100%">
+
+#### Alarmes
+
+Crie alarmes com contagem regressiva ou use o cronômetro. Com **Mostrar o alarme por cima do jogo**, ele fica num cantinho da tela enquanto você joga, e os alarmes ativos também aparecem no rodapé do HUD da campanha.
+
+<img src="imagens/tela-alarmes.webp" alt="Tela de alarmes" width="100%">
+
+### Build
 
 O programa usa o **Path of Building 2** que você tem instalado, sem abrir a janela dele, para mostrar o seu personagem, dizer se um item é melhor para a sua build e o que procurar no trade. No topo de todas as abas fica a **barra da build**: retrato, nome, DPS, vida efetiva, vida, escudo de energia, **Contra**, **Trocar build** e **Ajustes do PoB**. Embaixo, quatro abas: **Visão geral**, **Procurar upgrade**, **Onde gastar** e **Testar item**.
 
@@ -190,7 +211,7 @@ O programa usa o **Path of Building 2** que você tem instalado, sem abrir a jan
 - **Itens equipados** no formato do inventário do jogo, com a imagem e a cor da raridade de cada item. Os nomes ficam numa lista ao lado. Passe o mouse num item para ver o cartão dele, como no jogo, com os modificadores; clique para procurar um upgrade para aquele espaço.
 - **Habilidades da build:** cada habilidade mostra o nível e a qualidade da gema e as gemas de suporte ligadas nela. Escolha a habilidade principal e marque quais contam no **DPS total** (o "Include in Full DPS" do PoB). O programa recalcula na hora e a busca de upgrades passa a valer para essas habilidades.
 - **Evolução da build:** a cada mudança da build (reimportar no PoB, equipar um item, trocar a habilidade), o programa guarda o DPS, a vida efetiva, a vida e o nível e mostra um gráfico ao longo da liga.
-- **Minhas builds:** **Usar**, **Esconder** (some da lista, sem apagar nada do PoB) e **Apagar** (só as importadas e as cópias do Assist; vão para a lixeira). Em **Importar build**, cole um código do PoB ou um link do pobb.in: antes de importar, o programa mostra a classe, a ascendência, o nível e a habilidade principal.
+- **Minhas builds:** **Usar**, **Esconder** (some da lista, sem apagar nada do PoB) e **Apagar** (só as importadas; vão para a lixeira). Em **Importar build**, cole um código do PoB ou um link do pobb.in: antes de importar, o programa mostra a classe, a ascendência, o nível e a habilidade principal.
 - **Path of Building:** os botões **Reimportar no PoB** e **Atualizar do PoB**. Subiu de nível ou mudou a árvore? Clique em **Reimportar no PoB**, reimporte o personagem no PoB2 e salve: o programa se atualiza sozinho.
 - **Ajustes do PoB** (o botão na barra da build): a pasta, a versão do seu PoB (avisa quando sai uma nova: feche o PoB e clique em **Atualizar o PoB**), **Usar as betas do PoB** e **Comparar no jogo**.
 
@@ -211,22 +232,13 @@ O programa usa o **Path of Building 2** que você tem instalado, sem abrir a jan
 
 **Testar item:** cole qualquer item, em português ou inglês, e veja ao lado o item testado junto do equipado e o que ele muda no dano, na vida, nas resistências e no resto.
 
-**Equipei este item:** trocou de item no jogo? Clique nesse botão (em Testar item ou na janela do item). A mudança vai para uma cópia **"(Assist)"** da build, e a sua build original não é alterada. Quando quiser, **Levar para o PoB** grava as mudanças no Path of Building.
+**Equipei este item:** trocou de item no jogo? Clique nesse botão (em Testar item ou na janela do item). A mudança fica guardada à parte, na faixa **mudanças do Assist**, e a sua build do PoB não é alterada: dá para **ver**, **desfazer** ou, com **Levar para o PoB**, gravar no Path of Building (com cópia de segurança).
 
 <img src="imagens/pob.webp" alt="Upgrades no trade: espaços da build, busca e o item equipado agora" width="100%">
 
 > **Dica:** confira em **Habilidades da build** se a habilidade principal e as marcadas em DPS total são as de dano da sua build, para as contas saírem certas.
 
-#### Unções
-
-1. Diga quantas emoções destiladas de cada tipo você tem.
-2. A lista mostra os notáveis que dá para colocar no amuleto. Escolha a ordem: mais barata, mais cara, nome ou falta menos.
-3. Procure um notável pelo nome para ver a receita e o que falta.
-4. No jogo, use as 3 emoções no amuleto na ordem mostrada.
-
-<img src="imagens/tela-uncoes.webp" alt="Tela de unções com as emoções e os notáveis" width="100%">
-
-### Craft e mercado
+### Craft
 
 #### Bancada de craft
 
@@ -240,6 +252,17 @@ Nada aqui gasta moedas de verdade.
 
 <img src="imagens/craft.webp" alt="Arco sendo feito na bancada de craft" width="100%">
 
+#### Unções
+
+1. Diga quantas emoções destiladas de cada tipo você tem.
+2. A lista mostra os notáveis que dá para colocar no amuleto. Escolha a ordem: mais barata, mais cara, nome ou falta menos.
+3. Procure um notável pelo nome para ver a receita e o que falta.
+4. No jogo, use as 3 emoções no amuleto na ordem mostrada.
+
+<img src="imagens/tela-uncoes.webp" alt="Tela de unções com as emoções e os notáveis" width="100%">
+
+### Mercado
+
 #### Preços
 
 - Preços do poe.ninja da liga atual, com as categorias num menu à esquerda.
@@ -248,53 +271,46 @@ Nada aqui gasta moedas de verdade.
 
 <img src="imagens/economia.webp" alt="Preço das moedas da liga" width="100%">
 
-### Aprender
+#### Preço em massa
 
-#### Guias e builds
+Para saber o que vale vender de um baú inteiro.
+
+1. Aperte <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd> no jogo (ou **Ligar coleta** na tela).
+2. Dê <kbd>Ctrl</kbd> + <kbd>C</kbd> em cada item: ele entra na lista e nenhuma janela abre.
+3. Volte ao programa e rode o preço de todos de uma vez. Ele respeita os limites do site de trade e separa o que vale vender do que não vale e do que precisa ser visto à mão.
+
+### Guias
 
 Guias e builds do canal, escritos para ler junto com o jogo. Os termos sublinhados explicam o que é cada coisa. Nas builds, você filtra por classe, ascendência e objetivo e vai direto para o vídeo ou a página de quem fez.
 
 <img src="imagens/guias.webp" alt="Guias do canal" width="100%">
 
-### Macros e alarmes
+### Ajustes
 
-#### Macros de chat
-
-1. Crie comandos (como `/hideout` ou uma mensagem pronta) e escolha um ícone.
-2. No jogo, aperte <kbd>F3</kbd>: o menu abre perto do mouse. Aperte o número da macro.
-3. Escreva **@last** numa macro para responder a quem te sussurrou por último.
-4. <kbd>F5</kbd> vai direto para o esconderijo.
-
-<img src="imagens/tela-macros.webp" alt="Tela de macros de chat" width="100%">
-
-#### Alarmes
-
-Crie alarmes com contagem regressiva ou use o cronômetro. Com **Mostrar o alarme por cima do jogo**, ele fica num cantinho da tela enquanto você joga, e os alarmes ativos também aparecem no rodapé do HUD da campanha.
-
-<img src="imagens/tela-alarmes.webp" alt="Tela de alarmes" width="100%">
-
-### Configurações
-
-- **Atalhos:** troque a tecla de cada função (clique e aperte a tecla nova).
-- **Aparência:** idioma do programa, escala da interface (de 80% a 140%), modo Simples ou Detalhado e as dicas dos termos.
-- **Integração:** pasta do registro do jogo e título da janela (para GeForce NOW e parecidos).
-- **Preço:** a liga, o tipo de anúncio e o que aparece na janela de preço.
-- **Transmissão (OBS):** links para colocar o HUD da campanha e os alarmes na sua live, como fonte *Navegador* do OBS.
+- **Teclas:** troque a tecla de cada função (clique e aperte a tecla nova).
+- **Aparência e idioma:** idioma do programa, escala da interface (de 80% a 140%), modo Simples ou Detalhado e as dicas dos termos.
+- **Integração com o jogo:** pasta do registro do jogo e título da janela (para GeForce NOW e parecidos).
+- **Preços:** a liga, o tipo de anúncio e o que aparece na janela de preço.
+- **Diagnóstico:** confere se está tudo funcionando e refaz os primeiros passos.
+- **Comportamento:** entre outras opções, a **cópia das suas configurações**, para trocar de computador.
+- **Live (OBS):** links para colocar o HUD da campanha e os alarmes na sua live, como fonte *Navegador* do OBS.
 
 <img src="imagens/tela-config.webp" alt="Tela de configurações" width="100%">
 
 ## Problemas comuns
 
+O caminho mais rápido é **Ajustes › Diagnóstico**: ele confere o jogo, as teclas, o Path of Building e a internet, e diz o que fazer.
+
 <details>
 <summary><b>As janelas do programa não aparecem por cima do jogo</b></summary>
 
-Coloque o Path of Exile 2 em **janela sem bordas** (*Windowed Fullscreen*), em **Opções › Gráficos**. Em tela cheia exclusiva, o Windows não deixa nada aparecer por cima. Se você joga pelo GeForce NOW ou outro streaming, escreva um trecho do título da janela em **Configurações › Integração › Título da janela do jogo**.
+Coloque o Path of Exile 2 em **janela sem bordas** (*Windowed Fullscreen*), em **Opções › Gráficos**. Em tela cheia exclusiva, o Windows não deixa nada aparecer por cima. Se você joga pelo GeForce NOW ou outro streaming, escreva um trecho do título da janela em **Ajustes › Integração com o jogo › Título da janela do jogo**.
 </details>
 
 <details>
 <summary><b>A campanha não avança sozinha</b></summary>
 
-Confira em **Configurações › Integração** se o registro do jogo (`Client.txt`) foi encontrado. Ele fica na pasta `logs` do jogo (Steam: `steamapps\common\Path of Exile 2\logs`).
+Confira em **Ajustes › Integração com o jogo** se o registro do jogo (`Client.txt`) foi encontrado. Ele fica na pasta `logs` do jogo (Steam: `steamapps\common\Path of Exile 2\logs`).
 </details>
 
 <details>

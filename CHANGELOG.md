@@ -2,6 +2,145 @@
 
 O que mudou em cada versão do Zyraan PoE2 Assist. A mais nova fica no topo.
 
+## 0.2.0 beta 20 (26 de dezembro de 2026)
+
+Mais fácil de começar, mais fácil de entender e com um instalador próprio.
+
+**Para quem está chegando**
+- **Primeiros passos:** na primeira vez, o Assist acompanha você em 7 telas curtas: idioma, jogo, teclas, janelas no jogo, build, seu jeito de jogar e uma verificação final. Dá para pular e continuar depois.
+- **Diagnóstico** (Ajustes › Diagnóstico): confere o jogo, as teclas, o Path of Building e a internet, e diz o que fazer em cada problema. Ele avisa até quando o jogo está em tela cheia exclusiva, que esconde as janelas do Assist.
+- **Ajuda com pesquisa:** o botão **Como usar** agora reúne as telas, os problemas comuns, os termos do jogo e os atalhos.
+- **Tour na tela:** "Mostrar na tela" aponta cada parte da tela em que você está.
+
+**Navegação**
+- A **busca Ctrl+K** mostra as últimas telas usadas, e a **estrela** fixa a tarefa na tela inicial.
+- O menu da esquerda pode ser encolhido.
+- A janela volta no lugar, no tamanho e no monitor em que você deixou.
+- Aviso quando a mesma tecla está em duas funções.
+
+**Minha build**
+- **Números da build:** resistências, defesa, recuperação, habilidade principal e atributos num painel. O **maior golpe que você aguenta** de cada tipo mostra onde a build é fraca.
+- **Por qual peça começar:** o Path of Building mede quanto cada peça ajuda hoje, sem gastar busca no trade, e avisa quando ela segura um atributo que outro item exige.
+- **Path of Building 0.27:** a divisão por tipo de dano tinha sumido em builds cuja habilidade principal só lança outras (Weaver's Trap). Voltou, somando cada habilidade.
+- Títulos que apareciam cortados em janelas médias.
+
+**Farm**
+- **Contador do lote:** conta mapas, tempo e mortes pelo registro do jogo. Na Grande Expedição conta expedições; em Conquerors, castelos. No fim, você só anota o custo e o que ganhou.
+
+**Instalação e atualização**
+- **Instalador novo**, em português e inglês: escolhe a pasta e os atalhos, mostra de qual versão para qual você vai e guarda suas configurações. O desinstalador só apaga seus dados se você pedir.
+- Se a internet cair, a atualização **continua de onde parou**. Se não terminar, o Assist avisa e mostra a saída.
+- O que mudou em cada versão aparece dentro do programa, em Ajustes › Versão.
+- **Cópia das configurações** (Ajustes › Comportamento): um arquivo para levar tudo para outro computador.
+
+**Correções**
+- **Ctrl+R** deixava o programa em branco até ser reaberto. Se uma página cair, ela agora volta sozinha.
+- Electron atualizado, e o programa confere os próprios arquivos ao abrir.
+
+## 0.2.0 beta 19 (22 de dezembro de 2026, só em teste)
+
+Layout novo, price check mais certeiro, Upgrader mais confiável e uma leva grande de correções a caminho da 1.0. Os números 15 a 18 foram pulados.
+
+**Layout novo**
+- **Menu com poucas portas:** Início, Jogar, Build, Craft, Mercado e Guias, sempre com nome. As ferramentas de cada uma ficam em abas no alto.
+- **Busca rápida (Ctrl+K):** escreva o que quer fazer ("vender", "unção", "atalhos") e vá direto.
+- **Início que muda com você:** na campanha, mostra a sua etapa. Quem já está nos mapas vê farm, upgrades e preços.
+- **HUD em Painel lateral:** além de Faixa, Compacto e Completo, um painel que junta campanha, build, preços e buscas.
+
+**Price check**
+- **Modificadores valiosos já marcados:** em item raro ou mágico, até 3 modificadores T1 (e T2 dos mais procurados) já vêm marcados na busca.
+- **Únicos com variante** (Megalomaniac, The Vertex, Loreweave, Rite of Passage…): a busca exige a variante do seu item, e não a mais barata de todas.
+- **Poucos anúncios:** o Assist afrouxa a busca aos poucos e sempre avisa. Quando só acha itens piores que o seu, mostra **"Deve valer mais que"**.
+- **Único não identificado:** mostra quais únicos podem sair daquela base e quanto vale cada um.
+- **Item não identificado com qualidade** é comparado com a base certa, e **pilhas acima de 999** têm o valor calculado inteiro.
+- **Qualidade abaixo de 20%:** a conta subavaliava armas e armaduras; foi corrigida.
+- **Gemas de reforço com versão (I, II, III):** quando o texto copiado não diz a versão, o Assist pergunta qual é antes de buscar. Algumas gemas em português que eram confundidas com outros itens agora são reconhecidas.
+- **Erros do site de trade em português**, dizendo o que fazer.
+- **Limites do site** contados melhor: menos espera à toa e menos bloqueio.
+
+**Minha build e Upgrader**
+- **Orçamento em qualquer moeda:** "10 divine" agora também encontra os itens anunciados em exalted e outras moedas dentro desse valor.
+- **Lista antiga não engana mais:** se a build mudou depois da busca, a tela avisa e oferece **Buscar de novo**. O Onde gastar para e avisa se a build mudar no meio.
+- **Builds de lacaio:** o ganho de DPS de itens e suportes aparece. O que o Path of Building não calcula aparece como "não calculado", nunca como zero.
+- **Voltar do jogo para o Assist** não apaga mais os resultados da Minha build. Depois de 15 minutos parada, ela também não aparece mais como se nenhuma build estivesse escolhida.
+- **Procurar upgrade** ganhou o botão **Parar** e continua rodando se você sair da aba.
+- Se o site limitar no meio da busca, você vê os itens já baixados, com o aviso de amostra parcial.
+- O contador de cada espaço só conta itens que melhoram e não quebram a build.
+- "Buscar solução" não repete mais a busca sozinha ao voltar para a aba.
+- Código de build do Path of Exile 1 é recusado na importação, com o motivo, e não trava mais as outras builds.
+- Uma build salva no PoB vale mais que mudanças antigas do Assist, que vão para a pasta de backup.
+- Corrigidos: PoB que falhava no pedido seguinte depois de demorar, que fechava no meio de um cálculo e mudança gravada na build errada.
+
+**Campanha**
+- Sair e entrar de novo visitando um ato anterior, ou abrir um portal no meio da zona, não joga mais a rota para o lugar errado.
+- O cronômetro não soma mais o tempo de outro personagem.
+- Morrer e entrar logo na próxima área volta a avançar a etapa.
+- Conversas do chat não são mais confundidas com eventos do jogo.
+
+**No jogo**
+- **Atalhos recusados pelo Windows:** o Assist tenta de novo sozinho e avisa quando pode haver outra cópia dele aberta.
+- **Macro, /hideout ou sussurro que não saiu:** aparece um aviso por cima do jogo com o motivo provável. Eles também funcionam com uma imagem copiada.
+- **Dois monitores:** HUD, alarmes e janelas usam o tamanho e o lugar do monitor em que o jogo está.
+- O HUD volta sozinho depois de uma falha passageira na leitura do registro do jogo.
+- O tamanho que você dá às janelas não se perde mais ao mudar um ajuste, e o alarme aberto acompanha a mudança de tamanho.
+- Dá para salvar macros que respondem com **@last**.
+
+**Buscas (regex)**
+- "Varinhas" e "Cajados" não acendem mais waystones e moedas; em português, a busca de itens mágicos não acende mais moedas. Buscas já salvas são corrigidas sozinhas.
+- O Assist avisa quando uma busca passaria do limite de 250 caracteres no outro idioma do jogo.
+
+**Mercado, craft e farm**
+- **Preço em massa:** usa a cotação do momento, mostra a hora dela e avisa quando o poe.ninja não responde. Com 30 listas, avisa em vez de apagar a mais antiga, e o jogo mostra quando a lista enche.
+- Valores pequenos não aparecem mais como "0" no conversor e nas tabelas.
+- A bancada de craft numera os tiers como a janela do item.
+- A forja da janela do item não mostra mais no item novo a conta do anterior, e não manda trocar um modificador quando o PoB não calculou o dano da build.
+- As abas Bases, Joias e Builds só aparecem quando têm conteúdo.
+- **Farm só com o que alguém rodou na 1.0:** saíram 16 estratégias sem relato na versão atual. Ficaram 11, refeitas com as montagens de criadores e, quando existe, o resultado que eles contaram.
+- **Farms novos:** Delírio rápido, Abismo em área purificada (Fracturing Orbs) e Abismo com exilados em cidades. O de tábuas, o de Conquerors e o de Omens do Abismo mudaram bastante.
+- **Farm com layout novo:** diga o seu momento e veja até três farms indicados. Cada um mostra quem rodou, em quantos mapas e quanto rendeu.
+- **Ficha em três abas:** Montar (a receita curta, com o regex à mão), Rodar (o passo a passo) e Resultado. Com **Usar este farm**, ele fica no Início.
+
+**Filtro de loot e arquivos**
+- O filtro que você apagou não volta mais sozinho.
+- As mudanças na aparência do filtro continuam lá ao trocar de aba ou de tela.
+- Listas do preço em massa e escolhas do filtro têm cópia de segurança.
+- O link do OBS volta sozinho quando a porta é liberada.
+
+## 0.2.0 beta 14 (19 de dezembro de 2026, só em teste)
+
+App mais leve, Minha build sem as cópias "(Assist)", Configurações reorganizadas e a tela de Preços com abas novas, incluindo bases e joias para coletar e vender.
+
+- **Menos memória e processos:** o app parado gasta menos memória (cerca de 440 → 346 MB) e menos processador. Com o jogo aberto e várias janelas sobre ele, caiu de 7 para 4 processos (cerca de 841 → 540 MB).
+  - O **HUD** só é criado quando vai aparecer, com o jogo aberto, e fecha sozinho depois de 3 minutos sem o jogo.
+  - As **janelas sobre o jogo** (preço, item, macros, regex…) agora rodam num processo só.
+  - O Assist percebe a **troca de foco** do jogo e o **Ctrl+C** por aviso do Windows, em vez de ficar conferindo o tempo todo. Se o aviso falhar, volta ao jeito antigo.
+- **Minha build:**
+  - **Botão para atualizar a lista de builds:** uma build criada ou renomeada no PoB aparece sem sair da tela. A lista também se atualiza sozinha quando você volta para o app, e a build escolhida é lida de novo se mudou no PoB.
+  - **Mudanças do Assist no lugar da cópia "(Assist)":** trocar item, habilidade principal ou DPS no Assist não cria mais uma segunda build "(Assist)" na lista. As mudanças ficam guardadas à parte, numa faixa "N mudanças do Assist" com **Ver**, **Desfazer** e **Levar para o PoB** (que grava na build do PoB com backup e, com o PoB aberto, pergunta antes). As cópias "(Assist)" que você já tinha são convertidas sozinhas, sem perder nada.
+- **Configurações:** cada opção num lugar só. Os atalhos ficam todos em **Teclas**; o valor mínimo do preço em massa vai para a própria tela; as regras do Upgrader vão para os Ajustes do PoB na Minha build; "Liga particular" vira a opção "Outra liga (privada)…" da lista de ligas. As opções raras ficam num bloco **Avançado**, que abre sozinho quando alguma está em uso. A pergunta do idioma do jogo só aparece enquanto o Assist não descobriu sozinho.
+- **Janelas de preço e do item:** o canto agora muda o **formato** da janela (largura e altura no preço, largura no item), e o formato fica salvo para os próximos price checks. Os botões **A−** e **A+** no topo mudam só o tamanho do texto. "Redefinir tamanhos" volta tudo ao padrão.
+- **Preços em abas:** **Moedas**, **Itens únicos**, **Bases**, **Joias** e **Conversão**. Os itens únicos saíram da lista de moedas e ganharam uma aba própria; cada aba guarda a categoria e os marcados dela, e a busca procura só na aba aberta. A liga escolhida em Preços passa a valer para o app todo.
+- **Preços › Bases e Preços › Joias (novo):** bases, itens mágicos e joias que valem dinheiro para coletar e vender, com quantos anúncios há, o mais barato, o preço típico, a imagem do item e o botão **Ver no trade**. Os preços vêm de um robô do Zyraan que procura cada alvo no site de trade (anúncios de compra na hora), dentro dos limites que o site informa. Exemplos: cajado mágico com +4 em feitiços (~8 div), arco mágico com 160%+ de dano físico (~5 div), Time-Lost com 22%+ nas notáveis e Fúria por acerto (~9 div).
+- **Price check pela base do item:** item raro, mágico, joia, amuleto, frasco etc. agora é comparado de primeira com a **mesma base** (Anel de Ouro com Anéis de Ouro), não com o tipo inteiro (todos os anéis). A base define o implícito e as defesas, e o preço muda muito: no teste, um Anel de Ouro raro deu ≈ 41 ex procurando todos os anéis e ≈ 96 ex procurando só Anéis de Ouro. O clique no tipo continua lá para procurar o tipo inteiro. Item mágico copiado sem o nome dos afixos também acha a base certa dentro do nome.
+- **Limpeza:** saíram as telas de Notas e Trocas (que já estavam escondidas), endereços antigos que só redirecionavam e textos sem uso. As notas já salvas continuam guardadas.
+
+## 0.2.0 beta 13 (19 de dezembro de 2026, só em teste)
+
+Price check de itens únicos refeito e preços do poe.ninja vindos do nosso próprio banco.
+
+- **Busca nova de únicos:** em vez de marcar todos os modificadores e exigir uma cópia melhor em todos, o Assist agora procura **cópias com rolagem parecida com a sua em pelo menos metade dos modificadores** (linha "Rolagens parecidas com as suas", com − e + para pedir mais ou menos, e uma caixa para desligar). As linhas que entram nessa conta ganham uma marca na lista.
+  - A defesa e o DPS vêm desmarcados, porque já saem dos próprios modificadores.
+  - O mínimo de cada modificador é o seu valor com uma folga de 10% da faixa dele; em modificadores em que menor é melhor (como a recarga do Temporalis) vira um máximo.
+  - Item não corrompido procura só cópias não corrompidas.
+  - Com menos de 5 anúncios, o Assist refaz a busca uma vez com todas as cópias e avisa.
+  - Medido no site em 45 buscas: com rolls altos, a mediana de anúncios encontrados foi de 450 para 867, e nenhuma busca ficou abaixo de 5.
+- **"Quanto deve valer" também para únicos:** a mediana dos 10 anúncios mais baratos aparece na tela completa e na simples.
+- **Preço do poe.ninja mais honesto:** com poucos anúncios ele aparece com "confiança baixa" ou "média", e a dica explica que é o preço das cópias mais baratas, de qualquer rolagem.
+- **Banco de preços:** os preços do poe.ninja agora vêm de uma cópia atualizada de hora em hora no próprio repositório do Assist, como o poe.ninja pede que apps de computador façam. Se a cópia estiver velha ou fora do ar, o Assist consulta o poe.ninja direto, como antes.
+- **Busca vazia em peças de armadura:** o site do trade tem duas versões de modificadores como "#% increased Armour": a global (de anéis e amuletos) e a **(Local)**, da própria peça. O Assist usava a global, que nenhuma luva, peito, elmo, bota ou escudo tem, e a busca voltava com **0 anúncios** quando a armadura, a evasão ou o escudo de energia do item estavam marcados (quase todo único de armadura). Agora usa a versão da peça. Ex.: **Dedos da Árvore** com os filtros padrão: 0 → 360 anúncios; **Santuário de Geofri**: 0 → 1.261. A "Estimar por rolls" desses itens também volta a funcionar.
+- **Armas:** velocidade de ataque, precisão e Culling Strike também usam a versão da própria arma.
+- Chance de bloqueio de escudos, idem.
+
 ## 0.2.0 beta 12 (19 de dezembro de 2026)
 
 Price check que entende bem mais modificadores, em inglês e em português. Conferido contra todos os itens únicos do poe.ninja e todos os afixos, essências, runas e implícitos que os itens podem ter.
